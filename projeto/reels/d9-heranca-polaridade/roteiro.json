@@ -1,0 +1,131 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-heranca.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.55,
+   "secao": "polaridade",
+   "visual": "legado",
+   "legenda": "Você herdou o *sobrenome,* os hábitos da sua casa",
+   "soco": 0.05
+  },
+  {
+   "duracao": 3.05,
+   "secao": "polaridade",
+   "visual": "entram",
+   "legenda": "e, sem perceber, boa parte das suas *crenças.*"
+  },
+  {
+   "duracao": 4.0,
+   "secao": "polaridade",
+   "visual": "decidiu",
+   "legenda": "Alguém decidiu o que era *dinheiro,* alguém decidiu o que era *sucesso,*"
+  },
+  {
+   "duracao": 2.7,
+   "secao": "polaridade",
+   "visual": "teto",
+   "legenda": "alguém decidiu o que você podia *esperar* de si mesmo"
+  },
+  {
+   "duracao": 3.6,
+   "secao": "polaridade",
+   "visual": "pequeno",
+   "legenda": "e você *aceitou,* porque ainda não tinha como questionar."
+  },
+  {
+   "duracao": 3.5,
+   "secao": "polaridade",
+   "visual": "confianca",
+   "legenda": "Hoje isso aparece como um *bloqueio,* pouca *confiança*"
+  },
+  {
+   "duracao": 3.15,
+   "secao": "polaridade",
+   "visual": "mensagem",
+   "legenda": "e uma *mensagem importante* que você não consegue sustentar."
+  },
+  {
+   "duracao": 3.35,
+   "secao": "polaridade",
+   "visual": "etiqueta",
+   "legenda": "*Crença herdada* se disfarça de personalidade."
+  },
+  {
+   "duracao": 3.1,
+   "secao": "polaridade",
+   "visual": "titulo",
+   "legenda": "Entre as doze leis universais, a lei da *polaridade* ensina",
+   "titulo": "Lei da *Polaridade*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 2.6,
+   "secao": "polaridade",
+   "visual": "polos",
+   "legenda": "que tudo existe entre *dois polos.*"
+  },
+  {
+   "duracao": 5.2,
+   "secao": "polaridade",
+   "visual": "escala",
+   "legenda": "*Insegurança* e *firmeza* ocupam a mesma escala, e dá para conduzir um extremo ao outro."
+  },
+  {
+   "duracao": 1.95,
+   "secao": "polaridade",
+   "visual": "frasco",
+   "legenda": "É a *alquimia* dos sentimentos."
+  },
+  {
+   "duracao": 2.0,
+   "secao": "polaridade",
+   "visual": "observador",
+   "legenda": "O primeiro passo é *observar.*"
+  },
+  {
+   "duracao": 5.9,
+   "secao": "polaridade",
+   "visual": "diario",
+   "legenda": "Pegue um *caderno* e registre a infância, a adolescência e o que você desejava e deixou de desejar."
+  },
+  {
+   "duracao": 3.45,
+   "secao": "polaridade",
+   "visual": "separa",
+   "legenda": "Cada registro separa o que é *seu* do que foi *emprestado.*"
+  },
+  {
+   "duracao": 3.8,
+   "secao": "polaridade",
+   "visual": "reflexo",
+   "legenda": "Para quem estuda a polaridade, o de fora tende a refletir o de *dentro.*"
+  },
+  {
+   "duracao": 3.05,
+   "secao": "polaridade",
+   "visual": "engaja",
+   "legenda": "Salve este vídeo para começar o seu caderno *hoje,*",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 3.05,
+   "secao": "polaridade",
+   "visual": "engaja",
+   "legenda": "e envie para alguém que precisa *ouvir isso.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}

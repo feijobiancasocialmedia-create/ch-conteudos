@@ -1,0 +1,148 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-natureza.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.18,
+   "secao": "voz da alma",
+   "visual": "titulo",
+   "legenda": "Certa vez, perguntaram a *Einstein* se ele acreditava em Deus.",
+   "titulo": "Einstein e *Deus*",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 2.74,
+   "secao": "voz da alma",
+   "visual": "dialogo",
+   "legenda": "Ele respondeu que acreditava no Deus de *Spinoza.*"
+  },
+  {
+   "duracao": 2.48,
+   "secao": "voz da alma",
+   "visual": "linhatempo",
+   "legenda": "Spinoza, filósofo do século *XVII,*"
+  },
+  {
+   "duracao": 3.0,
+   "secao": "voz da alma",
+   "visual": "paisagem",
+   "legenda": "entendia Deus como a própria *natureza,* presente em tudo,"
+  },
+  {
+   "duracao": 1.42,
+   "secao": "voz da alma",
+   "visual": "distante",
+   "legenda": "e não o *juiz distante.*"
+  },
+  {
+   "duracao": 4.18,
+   "secao": "voz da alma",
+   "visual": "orbitas",
+   "legenda": "Einstein dizia que esse Deus se revela na *harmonia* e na *ordem* do que existe."
+  },
+  {
+   "duracao": 4.02,
+   "secao": "voz da alma",
+   "visual": "cartas",
+   "legenda": "Existe um texto muito *compartilhado,* como se fosse a voz do Deus de Spinoza."
+  },
+  {
+   "duracao": 3.9,
+   "secao": "voz da alma",
+   "visual": "estante",
+   "legenda": "Ele não aparece nas obras de Spinoza, mas a *ideia* que o inspira vem dele."
+  },
+  {
+   "duracao": 2.52,
+   "secao": "voz da alma",
+   "visual": "xicara",
+   "legenda": "Essa ideia convida a procurar o *sagrado* na vida comum."
+  },
+  {
+   "duracao": 1.88,
+   "secao": "voz da alma",
+   "visual": "amanhecer",
+   "legenda": "No *amanhecer,* no rio,"
+  },
+  {
+   "duracao": 1.52,
+   "secao": "voz da alma",
+   "visual": "encontro",
+   "legenda": "no olhar de quem você *ama.*"
+  },
+  {
+   "duracao": 3.46,
+   "secao": "voz da alma",
+   "visual": "titulo",
+   "legenda": "Deepak *Chopra,* no livro As Sete Leis Espirituais do Sucesso,",
+   "titulo": "Deepak *Chopra*",
+   "rotulo": "as 7 leis espirituais do sucesso",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 2.12,
+   "secao": "voz da alma",
+   "visual": "potencial",
+   "legenda": "ensina a Lei da Potencialidade *Pura.*",
+   "rotulo": "lei da potencialidade pura"
+  },
+  {
+   "duracao": 4.8,
+   "secao": "voz da alma",
+   "visual": "essencia",
+   "legenda": "A essência de quem somos é *consciência,* criatividade e infinitas possibilidades."
+  },
+  {
+   "duracao": 3.02,
+   "secao": "voz da alma",
+   "visual": "arvore",
+   "legenda": "Uma das práticas dessa lei é o contato com a *natureza.*"
+  },
+  {
+   "duracao": 2.54,
+   "secao": "voz da alma",
+   "visual": "celular",
+   "legenda": "Hoje, saia por *dez minutos* sem celular."
+  },
+  {
+   "duracao": 2.58,
+   "secao": "voz da alma",
+   "visual": "ceu",
+   "legenda": "Olhe uma árvore, o céu, a *luz da tarde.*"
+  },
+  {
+   "duracao": 2.56,
+   "secao": "voz da alma",
+   "visual": "pendulo",
+   "legenda": "Em silêncio, deixe a mente *desacelerar.*"
+  },
+  {
+   "duracao": 2.78,
+   "secao": "voz da alma",
+   "visual": "rostos",
+   "legenda": "Repita por *sete dias* e perceba como você se sente."
+  },
+  {
+   "duracao": 2.4,
+   "secao": "voz da alma",
+   "visual": "linkbio",
+   "legenda": "No link da bio que é *link de afiliada,*"
+  },
+  {
+   "duracao": 3.8,
+   "secao": "voz da alma",
+   "visual": "portal",
+   "legenda": "está o programa que eu indico para aprofundar esse caminho.",
+   "opcoes": {
+    "botao": true
+   }
+  }
+ ]
+}

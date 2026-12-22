@@ -1,0 +1,178 @@
+{
+  "config": {
+    "handle": "@codigo.hermetico.777",
+    "cor_destaque": "#E8603C",
+    "fps": 30,
+    "narracao": null,
+    "musica": null
+  },
+  "cenas": [
+    {
+      "duracao": 3.6,
+      "secao": "o problema",
+      "visual": "figura",
+      "opcoes": {
+        "balao": "Novo post"
+      },
+      "legenda": "Você posta todo dia... e mesmo assim *ninguém compra.*"
+    },
+    {
+      "duracao": 3.6,
+      "secao": "o problema",
+      "visual": "multidao",
+      "opcoes": {
+        "estado_publico": "apagada",
+        "coracoes": false
+      },
+      "legenda": "Seguidor você já tem. O que falta é *conexão.*"
+    },
+    {
+      "duracao": 3.4,
+      "secao": "a virada",
+      "visual": "titulo",
+      "rotulo": "isso não significa que",
+      "titulo": "o problema é *você*",
+      "legenda": "Conteúdo sem estratégia vira só *barulho.*"
+    },
+    {
+      "duracao": 3.4,
+      "secao": "a virada",
+      "visual": "olho",
+      "legenda": "Quem vende no Instagram primeiro aprende a *observar.*"
+    },
+    {
+      "duracao": 4.2,
+      "secao": "01 · perfil",
+      "visual": "perfil",
+      "opcoes": {
+        "bio": [
+          "Ajudo mulheres a vender",
+          "pelo Instagram",
+          "↓ comece por aqui"
+        ],
+        "destaques": [
+          "Comece",
+          "Provas",
+          "Método",
+          "Oferta"
+        ]
+      },
+      "legenda": "Começa com uma *análise do seu perfil*, bio e destaques."
+    },
+    {
+      "duracao": 4.4,
+      "secao": "02 · conteúdo",
+      "visual": "pilares",
+      "rotulo": "alinhados com o seu público",
+      "titulo": "*7* pilares",
+      "opcoes": {
+        "itens": [
+          "dor",
+          "desejo",
+          "prova",
+          "método",
+          "bastidor",
+          "objeção",
+          "oferta"
+        ]
+      },
+      "legenda": "*7 pilares de conteúdo* pensados pra quem você quer atrair."
+    },
+    {
+      "duracao": 5.0,
+      "secao": "03 · voz",
+      "visual": "chat",
+      "opcoes": {
+        "mensagens": [
+          {
+            "de": "lead",
+            "texto": "Vi seu post e me identifiquei muito"
+          },
+          {
+            "de": "voce",
+            "texto": "Que bom. Me conta: o que mais pesa pra você hoje?"
+          },
+          {
+            "de": "lead",
+            "texto": "Postar e não vender nada"
+          }
+        ]
+      },
+      "legenda": "Um *manual da voz* pra conversar na DM do seu jeito."
+    },
+    {
+      "duracao": 4.6,
+      "secao": "04 · funil",
+      "visual": "funil",
+      "opcoes": {
+        "etapas": [
+          "conteúdo",
+          "conexão",
+          "conversa",
+          "venda"
+        ]
+      },
+      "legenda": "E um *funil de social seller* feito pro seu negócio."
+    },
+    {
+      "duracao": 5.2,
+      "secao": "personalizado",
+      "visual": "lista",
+      "opcoes": {
+        "itens": [
+          "Funil de venda",
+          "Low ticket",
+          "Conteúdo orgânico",
+          "Páginas de venda",
+          "Entrega em *24h*",
+          "Venda automática"
+        ]
+      },
+      "legenda": "Tudo montado pro *seu* produto."
+    },
+    {
+      "duracao": 4.2,
+      "secao": "o resultado",
+      "visual": "conexoes",
+      "opcoes": {
+        "itens": [
+          {
+            "texto": "perfil",
+            "sub": "autoridade",
+            "icone": "perfil"
+          },
+          {
+            "texto": "conteúdo",
+            "sub": "desejo",
+            "icone": "estrela"
+          },
+          {
+            "texto": "voz",
+            "sub": "confiança",
+            "icone": "voz"
+          },
+          {
+            "texto": "funil",
+            "sub": "venda",
+            "icone": "funil"
+          }
+        ]
+      },
+      "legenda": "Quando tudo se conecta, a venda vira *consequência.*"
+    },
+    {
+      "duracao": 4.4,
+      "secao": "quero o meu",
+      "visual": "cta",
+      "opcoes": {
+        "botao": "comente FUNIL",
+        "passos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "legenda": "Comenta *FUNIL* que eu te mando como funciona."
+    }
+  ]
+}

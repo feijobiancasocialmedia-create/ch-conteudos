@@ -1,0 +1,159 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-doacao.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.0,
+   "secao": "lei da doação",
+   "visual": "transbordo",
+   "legenda": "Jesus disse uma frase simples sobre *abundância,*",
+   "titulo": "Lucas *6:38*",
+   "tamanho_titulo": 84,
+   "soco": 0.05
+  },
+  {
+   "duracao": 5.5,
+   "secao": "lei da doação",
+   "visual": "circulo",
+   "legenda": "dai, e vos será dado. Em outras palavras, quem oferece *primeiro* costuma receber depois."
+  },
+  {
+   "duracao": 3.0,
+   "secao": "lei da doação",
+   "visual": "ajuda",
+   "legenda": "Pense naquela pessoa que sempre *ajuda* quem está por perto."
+  },
+  {
+   "duracao": 1.5,
+   "secao": "lei da doação",
+   "visual": "carregador",
+   "legenda": "Empresta o *carregador,*"
+  },
+  {
+   "duracao": 2.2,
+   "secao": "lei da doação",
+   "visual": "aviso",
+   "legenda": "avisa quando surge uma *oportunidade,*"
+  },
+  {
+   "duracao": 1.4,
+   "secao": "lei da doação",
+   "visual": "escuta",
+   "legenda": "escuta sem *pressa.*"
+  },
+  {
+   "duracao": 3.7,
+   "secao": "lei da doação",
+   "visual": "ajuda",
+   "legenda": "Quando ela precisa de alguém, costuma aparecer gente disposta a *ajudar.*",
+   "opcoes": {
+    "inverso": true
+   }
+  },
+  {
+   "duracao": 2.9,
+   "secao": "lei da doação",
+   "visual": "lembrado",
+   "legenda": "Quem dá com generosidade costuma ser *lembrado.*"
+  },
+  {
+   "duracao": 2.35,
+   "secao": "lei da doação",
+   "visual": "titulo",
+   "legenda": "Foi essa a ideia que Jesus nos *ensinou.*",
+   "titulo": "Dai, e vos será *dado*",
+   "rotulo": "Lucas 6:38",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 2.45,
+   "secao": "lei da doação",
+   "visual": "titulo",
+   "legenda": "Deepak Chopra chama isso de *Lei da Doação,*",
+   "titulo": "Lei da *Doação*",
+   "rotulo": "Deepak Chopra",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 3.2,
+   "secao": "lei da doação",
+   "visual": "livro7",
+   "legenda": "No livro *As Sete Leis Espirituais do Sucesso.*"
+  },
+  {
+   "duracao": 2.5,
+   "secao": "lei da doação",
+   "visual": "ciclo",
+   "legenda": "Para ele, a vida funciona como uma *troca.*"
+  },
+  {
+   "duracao": 2.6,
+   "secao": "lei da doação",
+   "visual": "fluxo",
+   "legenda": "Quando você oferece algo, o *fluxo continua.*"
+  },
+  {
+   "duracao": 2.7,
+   "secao": "lei da doação",
+   "visual": "fluxo",
+   "legenda": "E quando segura tudo para si, ele *trava.*",
+   "opcoes": {
+    "trava": true
+   }
+  },
+  {
+   "duracao": 5.6,
+   "secao": "lei da doação",
+   "visual": "dons",
+   "legenda": "E dar não é só *dinheiro.* Pode ser *atenção,* um *elogio sincero,* uma *informação* que ajuda."
+  },
+  {
+   "duracao": 3.4,
+   "secao": "lei da doação",
+   "visual": "sobrecarga",
+   "legenda": "Escutar de verdade alguém *sobrecarregado* já é dar."
+  },
+  {
+   "duracao": 1.4,
+   "secao": "lei da doação",
+   "visual": "titulo",
+   "legenda": "Então faça isto *hoje.*",
+   "titulo": "Faça isto *hoje*",
+   "rotulo": "",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 4.3,
+   "secao": "lei da doação",
+   "visual": "escolha",
+   "legenda": "Escolha uma pessoa e dê a ela algo *pequeno,* sem esperar nada em troca."
+  },
+  {
+   "duracao": 3.5,
+   "secao": "lei da doação",
+   "visual": "engaja",
+   "legenda": "Comente *777* para ativar a abundância na sua vida.",
+   "opcoes": {
+    "modo": "palavra"
+   },
+   "legenda_inicio": 0.1,
+   "legenda_fim": 0.7
+  },
+  {
+   "duracao": 3.8,
+   "secao": "lei da doação",
+   "visual": "engaja",
+   "legenda": "E envie para alguém generoso que você *admira.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}

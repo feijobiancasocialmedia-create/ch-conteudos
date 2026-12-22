@@ -1,0 +1,187 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-toque.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 1.8,
+   "secao": "fé e medo",
+   "visual": "multidao",
+   "legenda": "*Jesus* parou no meio de uma multidão",
+   "soco": 0.05
+  },
+  {
+   "duracao": 1.7,
+   "secao": "fé e medo",
+   "visual": "toque",
+   "legenda": "por causa de um único *toque.*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "fé e medo",
+   "visual": "anos",
+   "legenda": "Havia *12 anos* que uma mulher sofria com hemorragia."
+  },
+  {
+   "duracao": 1.7,
+   "secao": "fé e medo",
+   "visual": "medicos",
+   "legenda": "Segundo o *Marcos 5,*",
+   "titulo": "Marcos *5*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 2.5,
+   "secao": "fé e medo",
+   "visual": "medicos",
+   "legenda": "ela gastou *tudo* com médicos e só *piorou.*"
+  },
+  {
+   "duracao": 2.6,
+   "secao": "fé e medo",
+   "visual": "ouviu",
+   "legenda": "Então, ouviu falar de *Jesus* e disse a si mesma."
+  },
+  {
+   "duracao": 3.2,
+   "secao": "fé e medo",
+   "visual": "roupa",
+   "legenda": "Se eu tocar apenas na *roupa dele,* ficarei curada."
+  },
+  {
+   "duracao": 2.1,
+   "secao": "fé e medo",
+   "visual": "atravessa",
+   "legenda": "Ela atravessou a *multidão* e tocou."
+  },
+  {
+   "duracao": 2.2,
+   "secao": "fé e medo",
+   "visual": "poder",
+   "legenda": "Jesus sentiu que um *poder* saiu dele."
+  },
+  {
+   "duracao": 1.8,
+   "secao": "fé e medo",
+   "visual": "diferente",
+   "legenda": "Aquele toque era *diferente.*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "fé e medo",
+   "visual": "titulo",
+   "legenda": "E ele disse, filha, a tua fé *te curou.*",
+   "titulo": "A tua fé *te curou*",
+   "rotulo": "Marcos 5:34",
+   "tamanho_titulo": 96
+  },
+  {
+   "duracao": 2.8,
+   "secao": "fé e medo",
+   "visual": "multidao",
+   "legenda": "*Pare nisso.* Muita gente encostou em Jesus naquele dia."
+  },
+  {
+   "duracao": 2.1,
+   "secao": "fé e medo",
+   "visual": "toque",
+   "legenda": "Só uma tocou *acreditando.*"
+  },
+  {
+   "duracao": 3.3,
+   "secao": "fé e medo",
+   "visual": "titulo",
+   "legenda": "Entre as doze leis universais, a *lei da atração* ensina",
+   "titulo": "Lei da *Atração*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 2.1,
+   "secao": "fé e medo",
+   "visual": "ima",
+   "legenda": "que aquilo em que mais *focamos* e sentimos"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "fé e medo",
+   "visual": "ima",
+   "legenda": "tende a atrair experiências *parecidas.*"
+  },
+  {
+   "duracao": 1.6,
+   "secao": "fé e medo",
+   "visual": "dentro",
+   "legenda": "Agora, olhe para *dentro.*"
+  },
+  {
+   "duracao": 1.8,
+   "secao": "fé e medo",
+   "visual": "foco",
+   "legenda": "Você diz que quer manifestar um *desejo,*"
+  },
+  {
+   "duracao": 2.2,
+   "secao": "fé e medo",
+   "visual": "ensaio",
+   "legenda": "mas passa o dia ensaiando seu *medo.*"
+  },
+  {
+   "duracao": 2.2,
+   "secao": "fé e medo",
+   "visual": "fememedo",
+   "legenda": "O medo é a *fé* na direção *contrária.*"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "fé e medo",
+   "visual": "fememedo",
+   "legenda": "Quando a fé falta, o *medo* costuma ocupar o lugar.",
+   "opcoes": {
+    "ocupa": true
+   }
+  },
+  {
+   "duracao": 2.5,
+   "secao": "fé e medo",
+   "visual": "escreveMedo",
+   "legenda": "Hoje, escreva o *medo* que você mais repete",
+   "opcoes": {
+    "fase": 1
+   }
+  },
+  {
+   "duracao": 2.9,
+   "secao": "fé e medo",
+   "visual": "escreveMedo",
+   "legenda": "e reescreva como um *desejo* em uma frase.",
+   "opcoes": {
+    "fase": 2
+   }
+  },
+  {
+   "duracao": 1.1,
+   "secao": "fé e medo",
+   "visual": "titulo",
+   "legenda": "O que você escolhe *viver?*",
+   "titulo": "O que você escolhe *viver*",
+   "rotulo": "",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 5.5,
+   "secao": "fé e medo",
+   "visual": "engaja",
+   "legenda": "Comente *777* para comprovar que você está determinado a mudar.",
+   "opcoes": {
+    "modo": "palavra"
+   }
+  }
+ ]
+}

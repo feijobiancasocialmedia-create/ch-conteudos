@@ -1,0 +1,166 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-pedir.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 1.9,
+   "secao": "intenção e desejo",
+   "visual": "pedir",
+   "legenda": "Jesus nos ensinou a *pedir.*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 2.1,
+   "secao": "intenção e desejo",
+   "visual": "pedir",
+   "legenda": "Em *Marcos 11,* ele fala em pedir,",
+   "titulo": "Marcos *11*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 2.0,
+   "secao": "intenção e desejo",
+   "visual": "crer",
+   "legenda": "*acreditando* que já recebeu."
+  },
+  {
+   "duracao": 2.2,
+   "secao": "intenção e desejo",
+   "visual": "titulo",
+   "legenda": "Repare nos três *verbos principais.*",
+   "titulo": "Três *verbos*",
+   "rotulo": "",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 2.5,
+   "secao": "intenção e desejo",
+   "visual": "verbos3",
+   "legenda": "*Pedir, buscar* e *receber.*"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "intenção e desejo",
+   "visual": "movimento",
+   "legenda": "Pedir e buscar pedem *movimento.*"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "intenção e desejo",
+   "visual": "soltar",
+   "legenda": "Receber pede *soltar.*"
+  },
+  {
+   "duracao": 1.5,
+   "secao": "intenção e desejo",
+   "visual": "gps",
+   "legenda": "Pense no *GPS.*"
+  },
+  {
+   "duracao": 3.3,
+   "secao": "intenção e desejo",
+   "visual": "gps",
+   "legenda": "Se você digita só *cidade,* ele não sabe para onde te levar."
+  },
+  {
+   "duracao": 4.1,
+   "secao": "intenção e desejo",
+   "visual": "gpsrota",
+   "legenda": "Mas com o endereço *exato,* ele traça a rota e te leva onde quiser."
+  },
+  {
+   "duracao": 2.1,
+   "secao": "intenção e desejo",
+   "visual": "foco",
+   "legenda": "Com o desejo, é a *mesma coisa.*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "intenção e desejo",
+   "visual": "zigue",
+   "legenda": "Quem pede de forma *vaga,* costuma agir de forma *vaga.*"
+  },
+  {
+   "duracao": 3.4,
+   "secao": "intenção e desejo",
+   "visual": "qualquer",
+   "legenda": "Quem não sabe o que quer, acaba aceitando *qualquer coisa.*"
+  },
+  {
+   "duracao": 3.5,
+   "secao": "intenção e desejo",
+   "visual": "titulo",
+   "legenda": "Deepak Chopra chama isso de *Lei da Intenção e do Desejo,*",
+   "titulo": "Intenção e *Desejo*",
+   "rotulo": "lei de Deepak Chopra",
+   "tamanho_titulo": 92
+  },
+  {
+   "duracao": 2.8,
+   "secao": "intenção e desejo",
+   "visual": "livro7",
+   "legenda": "no livro *As Sete Leis Espirituais do Sucesso.*"
+  },
+  {
+   "duracao": 4.7,
+   "secao": "intenção e desejo",
+   "visual": "direciona",
+   "legenda": "Para ele, a *intenção* direciona a energia e orienta as nossas *ações.*"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "intenção e desejo",
+   "visual": "titulo",
+   "legenda": "A prática que ele propõe é *simples.*",
+   "titulo": "Uma prática *simples*",
+   "rotulo": "",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 4.7,
+   "secao": "intenção e desejo",
+   "visual": "lista",
+   "legenda": "Escrever o que você deseja e ler essa lista antes de *dormir* e ao *acordar.*"
+  },
+  {
+   "duracao": 1.4,
+   "secao": "intenção e desejo",
+   "visual": "titulo",
+   "legenda": "Então faça isso *agora.*",
+   "titulo": "Faça isso *agora*",
+   "rotulo": "",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 2.0,
+   "secao": "intenção e desejo",
+   "visual": "engaja",
+   "legenda": "Escreva um desejo aqui nos *comentários,*",
+   "opcoes": {
+    "modo": "comente"
+   }
+  },
+  {
+   "duracao": 2.6,
+   "secao": "intenção e desejo",
+   "visual": "reconhece",
+   "legenda": "tão claro que alguém de fora consiga *reconhecer.*"
+  },
+  {
+   "duracao": 5.3,
+   "secao": "intenção e desejo",
+   "visual": "engaja",
+   "legenda": "Depois, *salve* este vídeo para lembrar que é preciso agir todos os dias.",
+   "opcoes": {
+    "modo": "salve"
+   }
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-alquimia.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.1,
+   "secao": "transmutação",
+   "visual": "alquimista",
+   "legenda": "Jesus foi, entre outras coisas, um *alquimista* de pessoas.",
+   "soco": 0.05
+  },
+  {
+   "duracao": 5.6,
+   "secao": "transmutação",
+   "visual": "doze",
+   "legenda": "Ele escolheu *doze homens* muito diferentes entre si, e cada um chegou com uma *fraqueza* que o Evangelho não esconde."
+  },
+  {
+   "duracao": 1.4,
+   "secao": "transmutação",
+   "visual": "impulso",
+   "legenda": "Simão era *impulsivo.*"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "transmutação",
+   "visual": "pedra",
+   "legenda": "Jesus o chamou de Pedro, que significa *pedra,*"
+  },
+  {
+   "duracao": 2.6,
+   "secao": "transmutação",
+   "visual": "rocha",
+   "legenda": "e disse que sobre aquela *rocha* construiria sua comunidade."
+  },
+  {
+   "duracao": 4.1,
+   "secao": "transmutação",
+   "visual": "trovao",
+   "legenda": "Tiago e João eram conhecidos como os *Filhos do Trovão,* de temperamento explosivo."
+  },
+  {
+   "duracao": 3.0,
+   "secao": "transmutação",
+   "visual": "amor",
+   "legenda": "Anos depois, João é lembrado como o *Discípulo do Amor.*"
+  },
+  {
+   "duracao": 0.9,
+   "secao": "transmutação",
+   "visual": "titulo",
+   "legenda": "Isso tem nome.",
+   "titulo": "Isso tem *nome*",
+   "tamanho_titulo": 120
+  },
+  {
+   "duracao": 4.0,
+   "secao": "transmutação",
+   "visual": "titulo",
+   "legenda": "Entre as doze leis universais, é a lei da *transmutação perpétua* da energia.",
+   "titulo": "Transmutação perpétua da *energia*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 88
+  },
+  {
+   "duracao": 3.5,
+   "secao": "transmutação",
+   "visual": "chumbo",
+   "legenda": "Ela ensina que toda *energia* pode ser transformada em outra,"
+  },
+  {
+   "duracao": 2.6,
+   "secao": "transmutação",
+   "visual": "partida",
+   "legenda": "e que o ponto de *partida* não decide o ponto de *chegada.*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "transmutação",
+   "visual": "exemplo",
+   "legenda": "Repare no método. Jesus transformava pelo *exemplo.*"
+  },
+  {
+   "duracao": 2.3,
+   "secao": "transmutação",
+   "visual": "sombra",
+   "legenda": "Chamava cada um pelo que podia vir a *ser,*"
+  },
+  {
+   "duracao": 2.55,
+   "secao": "transmutação",
+   "visual": "lado",
+   "legenda": "caminhava ao lado deles e ensinava na *prática.*"
+  },
+  {
+   "duracao": 2.45,
+   "secao": "transmutação",
+   "visual": "mesa",
+   "legenda": "A mudança nasceu da *convivência* e da *repetição.*"
+  },
+  {
+   "duracao": 1.45,
+   "secao": "transmutação",
+   "visual": "titulo",
+   "legenda": "Isso vale para *você* hoje.",
+   "titulo": "Vale para *você*",
+   "tamanho_titulo": 120
+  },
+  {
+   "duracao": 3.85,
+   "secao": "transmutação",
+   "visual": "energias",
+   "legenda": "A sua impulsividade, o seu medo e a sua raiva também são *energia.*"
+  },
+  {
+   "duracao": 2.5,
+   "secao": "transmutação",
+   "visual": "conduz",
+   "legenda": "E energia pode ser conduzida para *outro lugar.*"
+  },
+  {
+   "duracao": 3.45,
+   "secao": "transmutação",
+   "visual": "fraqforca",
+   "legenda": "Escolhe uma *fraqueza* sua e pergunte em que *força* ela pode se transformar."
+  },
+  {
+   "duracao": 2.6,
+   "secao": "transmutação",
+   "visual": "engaja",
+   "legenda": "Salve esse vídeo para voltar a essa pergunta,",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 3.05,
+   "secao": "transmutação",
+   "visual": "engaja",
+   "legenda": "e envie para alguém que você acredita que pode se *transformar.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}

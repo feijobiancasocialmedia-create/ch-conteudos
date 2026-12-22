@@ -1,0 +1,165 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-mente.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.74,
+   "secao": "mente desprogramada",
+   "visual": "loop",
+   "legenda": "Tem pensamentos que você repete todos os dias"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "mente desprogramada",
+   "visual": "titulo",
+   "legenda": "e que nunca foram *escolhidos* por você.",
+   "titulo": "Nunca *escolhidos*",
+   "rotulo": "por você",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 2.8,
+   "secao": "mente desprogramada",
+   "visual": "vozes",
+   "legenda": "Muitos chegaram cedo pela voz de quem cuidou de você,"
+  },
+  {
+   "duracao": 1.56,
+   "secao": "mente desprogramada",
+   "visual": "escola",
+   "legenda": "pelo que você ouviu na *escola,*"
+  },
+  {
+   "duracao": 1.74,
+   "secao": "mente desprogramada",
+   "visual": "casa",
+   "legenda": "pelo que se repetia em *casa.*"
+  },
+  {
+   "duracao": 2.52,
+   "secao": "mente desprogramada",
+   "visual": "frase",
+   "legenda": "Frases como, *dinheiro não nasce em árvore,*",
+   "opcoes": {
+    "texto": "dinheiro não|nasce em árvore"
+   }
+  },
+  {
+   "duracao": 2.34,
+   "secao": "mente desprogramada",
+   "visual": "frase",
+   "legenda": "ou, *preciso ser forte o tempo todo.*",
+   "opcoes": {
+    "texto": "preciso ser forte|o tempo todo"
+   }
+  },
+  {
+   "duracao": 3.58,
+   "secao": "mente desprogramada",
+   "visual": "absorve",
+   "legenda": "Você as ouviu tantas vezes que passaram a soar como você *mesmo.*"
+  },
+  {
+   "duracao": 2.04,
+   "secao": "mente desprogramada",
+   "visual": "trilha",
+   "legenda": "Um padrão é um hábito mental *aprendido,*"
+  },
+  {
+   "duracao": 2.34,
+   "secao": "mente desprogramada",
+   "visual": "re",
+   "legenda": "e o que se aprende pode ser *reaprendido.*"
+  },
+  {
+   "duracao": 3.28,
+   "secao": "mente desprogramada",
+   "visual": "titulo",
+   "legenda": "O Caibalion, de 1908, diz que o Todo é *mente.*",
+   "titulo": "O Todo é *mente*",
+   "rotulo": "caibalion · 1908",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 3.26,
+   "secao": "mente desprogramada",
+   "visual": "pilha",
+   "legenda": "O que você repete por dentro, *pesa* no que você vive."
+  },
+  {
+   "duracao": 4.1,
+   "secao": "mente desprogramada",
+   "visual": "titulo",
+   "legenda": "Entre as doze leis universais, a Lei da Transmutação Perpétua da Energia,",
+   "titulo": "Transmutação *perpétua*",
+   "rotulo": "doze leis universais",
+   "tamanho_titulo": 76
+  },
+  {
+   "duracao": 2.34,
+   "secao": "mente desprogramada",
+   "visual": "transforma",
+   "legenda": "diz que tudo está em constante *transformação,*"
+  },
+  {
+   "duracao": 4.26,
+   "secao": "mente desprogramada",
+   "visual": "alquimia",
+   "legenda": "e que novas atitudes podem transformar *experiências, emoções e padrões.*"
+  },
+  {
+   "duracao": 2.02,
+   "secao": "mente desprogramada",
+   "visual": "lupa",
+   "legenda": "O primeiro passo é *enxergar* o padrão."
+  },
+  {
+   "duracao": 3.36,
+   "secao": "mente desprogramada",
+   "visual": "post",
+   "legenda": "Hoje, anote *três frases* que você repete sobre si mesmo."
+  },
+  {
+   "duracao": 3.16,
+   "secao": "mente desprogramada",
+   "visual": "titulo",
+   "legenda": "Ao lado de cada uma escreva, de quem é essa *voz.*",
+   "titulo": "De quem é *essa voz?*",
+   "tamanho_titulo": 96
+  },
+  {
+   "duracao": 3.8,
+   "secao": "mente desprogramada",
+   "visual": "reescreve",
+   "legenda": "Depois, escolha uma delas e reescreva do jeito que você quer *viver.*"
+  },
+  {
+   "duracao": 1.58,
+   "secao": "mente desprogramada",
+   "visual": "arco7",
+   "legenda": "Leia em voz alta por *sete dias.*"
+  },
+  {
+   "duracao": 1.36,
+   "secao": "mente desprogramada",
+   "visual": "linkbio",
+   "legenda": "No link da *bio,*"
+  },
+  {
+   "duracao": 4.42,
+   "secao": "mente desprogramada",
+   "visual": "portal",
+   "legenda": "está o programa que eu indico para aprofundar esse caminho.",
+   "opcoes": {
+    "botao": true
+   }
+  }
+ ]
+}

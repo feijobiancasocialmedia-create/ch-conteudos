@@ -1,0 +1,14 @@
+# material gerado ou de entrada, não versionado
+node_modules/
+__pycache__/
+*.pyc
+*.bak
+*.wav
+x.mp4
+render.log
+ultimo.jpg
+ult.jpg
+projeto/reels/*/audio/
+projeto/reels/*/cenas/
+projeto/reels/*/previa_quadros/
+projeto/musica/

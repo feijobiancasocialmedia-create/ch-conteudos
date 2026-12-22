@@ -1,0 +1,175 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-protecao.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.2,
+   "secao": "proteção",
+   "visual": "titulo",
+   "legenda": "Tem gente que se orgulha de viver *preocupada,*",
+   "titulo": "Orgulho de *preocupar*",
+   "tamanho_titulo": 84,
+   "titulo_y": 600
+  },
+  {
+   "duracao": 2.4,
+   "secao": "proteção",
+   "visual": "medalha",
+   "legenda": "como se preocupação fosse prova de *amor.*"
+  },
+  {
+   "duracao": 1.565,
+   "secao": "proteção",
+   "visual": "titulo",
+   "legenda": "Florence Scovel *Shinn,*",
+   "titulo": "Florence Scovel *Shinn*",
+   "tamanho_titulo": 92,
+   "rotulo": "a autora"
+  },
+  {
+   "duracao": 2.515,
+   "secao": "proteção",
+   "visual": "livro",
+   "legenda": "no livro O Jogo da Vida e Como Jogá-lo,"
+  },
+  {
+   "duracao": 3.58,
+   "secao": "proteção",
+   "visual": "problemas",
+   "legenda": "escreveu sobre uma mulher que se gabava dos próprios *problemas.*"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "proteção",
+   "visual": "esteira",
+   "legenda": "E nunca lhe faltava *um* para contar."
+  },
+  {
+   "duracao": 2.14,
+   "secao": "proteção",
+   "visual": "heranca",
+   "legenda": "Muita gente herdou a ideia"
+  },
+  {
+   "duracao": 2.12,
+   "secao": "proteção",
+   "visual": "alerta",
+   "legenda": "de que boa mãe é a que vive em *alerta.*"
+  },
+  {
+   "duracao": 1.885,
+   "secao": "proteção",
+   "visual": "cubo",
+   "legenda": "A autora via de *outro jeito.*"
+  },
+  {
+   "duracao": 3.795,
+   "secao": "proteção",
+   "visual": "nuvem",
+   "legenda": "Para ela, o medo desenha na mente uma imagem *nítida* do que se teme,",
+   "opcoes": {
+    "modo": "desenha"
+   }
+  },
+  {
+   "duracao": 2.125,
+   "secao": "proteção",
+   "visual": "nuvem",
+   "legenda": "e essa imagem tende a se *repetir.*",
+   "opcoes": {
+    "modo": "eco"
+   }
+  },
+  {
+   "duracao": 3.995,
+   "secao": "proteção",
+   "visual": "titulo",
+   "legenda": "O Caibalion, de 1908, ensina a Lei do *Mentalismo:*",
+   "titulo": "Lei do *Mentalismo*",
+   "rotulo": "caibalion · 1908",
+   "tamanho_titulo": 92
+  },
+  {
+   "duracao": 1.4,
+   "secao": "proteção",
+   "visual": "mente",
+   "legenda": "o Todo é *mente.*"
+  },
+  {
+   "duracao": 3.62,
+   "secao": "proteção",
+   "visual": "balanca",
+   "legenda": "O que ocupa a sua mente *pesa* na forma como você vive."
+  },
+  {
+   "duracao": 2.405,
+   "secao": "proteção",
+   "visual": "alcance",
+   "legenda": "Cuidar é fazer o que está ao seu *alcance.*"
+  },
+  {
+   "duracao": 4.665,
+   "secao": "proteção",
+   "visual": "palco",
+   "legenda": "Preocupar-se sem parar é *ensaiar,* na imaginação, o que você mais teme."
+  },
+  {
+   "duracao": 3.0,
+   "secao": "proteção",
+   "visual": "nuvem",
+   "legenda": "Hoje, quando a imagem do medo *aparecer,*",
+   "opcoes": {
+    "modo": "aparece"
+   }
+  },
+  {
+   "duracao": 1.88,
+   "secao": "proteção",
+   "visual": "protecao",
+   "legenda": "diga: isso está sob a *proteção divina,*"
+  },
+  {
+   "duracao": 1.11,
+   "secao": "proteção",
+   "visual": "titulo",
+   "legenda": "e eu *confio.*",
+   "titulo": "Eu *confio*",
+   "tamanho_titulo": 110
+  },
+  {
+   "duracao": 3.13,
+   "secao": "proteção",
+   "visual": "troca",
+   "legenda": "Troque a cena temida pela que você deseja *ver.*"
+  },
+  {
+   "duracao": 2.225,
+   "secao": "proteção",
+   "visual": "caminhar",
+   "legenda": "Depois, faça a *sua parte.*"
+  },
+  {
+   "duracao": 1.235,
+   "secao": "proteção",
+   "visual": "linkbio",
+   "legenda": "No link da bio,"
+  },
+  {
+   "duracao": 5.51,
+   "secao": "proteção",
+   "visual": "portal",
+   "legenda": "está o programa que eu indico para aprofundar esse caminho.",
+   "opcoes": {
+    "botao": true
+   },
+   "legenda_fim": 0.2
+  }
+ ]
+}

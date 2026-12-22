@@ -1,0 +1,166 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-reino.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 4.7,
+   "secao": "correspondência",
+   "visual": "busca",
+   "legenda": "Jesus foi, entre outras coisas, quem mudou o sentido da *busca espiritual.*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 3.4,
+   "secao": "correspondência",
+   "visual": "reino",
+   "legenda": "Perguntaram a Ele quando chegaria o *reino de Deus,*"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "correspondência",
+   "visual": "reino",
+   "legenda": "E Ele respondeu que o reino não vem de forma *visível*",
+   "titulo": "Lucas *17:20-21*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 2.0,
+   "secao": "correspondência",
+   "visual": "aquiali",
+   "legenda": "e que não adianta procurar *aqui* ou *ali*"
+  },
+  {
+   "duracao": 1.7,
+   "secao": "correspondência",
+   "visual": "dentro",
+   "legenda": "porque está *dentro de nós.*"
+  },
+  {
+   "duracao": 2.1,
+   "secao": "correspondência",
+   "visual": "doze",
+   "legenda": "Entre as *doze leis universais,*"
+  },
+  {
+   "duracao": 2.7,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "é a lei da correspondência que explica essa *teoria.*",
+   "titulo": "Lei da *Correspondência*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 2.3,
+   "secao": "correspondência",
+   "visual": "correspondencia",
+   "legenda": "Ela ensina que o que acontece por *dentro* de nós"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "correspondência",
+   "visual": "correspondencia",
+   "legenda": "pode se refletir na forma como vivemos por *fora.*"
+  },
+  {
+   "duracao": 1.0,
+   "secao": "correspondência",
+   "visual": "espelho",
+   "legenda": "Pense num *espelho.*"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "correspondência",
+   "visual": "espelho",
+   "legenda": "Se o cabelo está bagunçado, não adianta ajeitar o *reflexo.*"
+  },
+  {
+   "duracao": 2.2,
+   "secao": "correspondência",
+   "visual": "arruma",
+   "legenda": "Quem organiza só o *lado de fora,*"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "correspondência",
+   "visual": "arruma",
+   "legenda": "passa a vida arrumando o *reflexo* externo."
+  },
+  {
+   "duracao": 1.5,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "Isso vale para você *hoje.*",
+   "titulo": "Vale para você *hoje*",
+   "rotulo": "",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 3.1,
+   "secao": "correspondência",
+   "visual": "sinais",
+   "legenda": "A sua *pressa,* o seu *cansaço* e a sua *inquietação*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "correspondência",
+   "visual": "porDentro",
+   "legenda": "também podem dizer algo sobre o que está por *dentro.*"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "correspondência",
+   "visual": "manha",
+   "legenda": "*Amanhã,* antes de abrir o celular,"
+  },
+  {
+   "duracao": 1.8,
+   "secao": "correspondência",
+   "visual": "resp3",
+   "legenda": "faça *três respirações* lentas"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "correspondência",
+   "visual": "estados",
+   "legenda": "e escolha um *estado* para levar ao dia."
+  },
+  {
+   "duracao": 2.0,
+   "secao": "correspondência",
+   "visual": "estados",
+   "legenda": "*Calma, fé* ou *gratidão.*",
+   "opcoes": {
+    "nomes": true
+   }
+  },
+  {
+   "duracao": 4.0,
+   "secao": "correspondência",
+   "visual": "reacao",
+   "legenda": "Depois, observe como ele muda sua *reação* aos acontecimentos do dia."
+  },
+  {
+   "duracao": 2.5,
+   "secao": "correspondência",
+   "visual": "engaja",
+   "legenda": "*Envie* esse vídeo para alguém que vive *inquieto*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  },
+  {
+   "duracao": 4.6,
+   "secao": "correspondência",
+   "visual": "siga",
+   "legenda": "e *siga o perfil* para mais conteúdos de desenvolvimento espiritual."
+  }
+ ]
+}

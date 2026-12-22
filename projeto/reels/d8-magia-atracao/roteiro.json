@@ -1,0 +1,139 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-atracao.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.7,
+   "secao": "lei da atração",
+   "visual": "runas",
+   "legenda": "Existe uma prática que muita gente chama de *magia*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 2.25,
+   "secao": "lei da atração",
+   "visual": "poucos",
+   "legenda": "e quase ninguém *aprendeu* a usar."
+  },
+  {
+   "duracao": 2.45,
+   "secao": "lei da atração",
+   "visual": "muro",
+   "legenda": "O *preconceito* afasta muita gente dela,"
+  },
+  {
+   "duracao": 3.6,
+   "secao": "lei da atração",
+   "visual": "cabeca",
+   "legenda": "e a pessoa fica sem acessar uma *ferramenta* que já carrega na própria cabeça."
+  },
+  {
+   "duracao": 4.15,
+   "secao": "lei da atração",
+   "visual": "titulo",
+   "legenda": "Entre as doze leis universais, ela tem nome: *Lei da Atração.*",
+   "titulo": "Lei da *Atração*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 120
+  },
+  {
+   "duracao": 2.75,
+   "secao": "lei da atração",
+   "visual": "ima",
+   "legenda": "A lei ensina que você *atrai* aquilo com que vibra,"
+  },
+  {
+   "duracao": 3.4,
+   "secao": "lei da atração",
+   "visual": "pensasente",
+   "legenda": "e que essa vibração começa no *pensamento* e no *sentimento.*"
+  },
+  {
+   "duracao": 1.8,
+   "secao": "lei da atração",
+   "visual": "passos",
+   "legenda": "Antes existe um *processo:*"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "lei da atração",
+   "visual": "crenca",
+   "legenda": "autoconhecimento, *crenças limitantes* para ressignificar"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "lei da atração",
+   "visual": "padrao",
+   "legenda": "e *padrões antigos* para encerrar."
+  },
+  {
+   "duracao": 6.5,
+   "secao": "lei da atração",
+   "visual": "visualiza",
+   "legenda": "Depois vem a *visualização.* A mente é a ferramenta que você tem para ver uma versão sua que ainda *não existe.*"
+  },
+  {
+   "duracao": 2.2,
+   "secao": "lei da atração",
+   "visual": "entra",
+   "legenda": "Com a imagem clara, entra o *coração.*"
+  },
+  {
+   "duracao": 4.2,
+   "secao": "lei da atração",
+   "visual": "palavras",
+   "legenda": "O que essa versão sente? Felicidade, plenitude, gratidão."
+  },
+  {
+   "duracao": 3.0,
+   "secao": "lei da atração",
+   "visual": "minuto",
+   "legenda": "Sinta isso agora, e não só por *um minuto.*"
+  },
+  {
+   "duracao": 3.3,
+   "secao": "lei da atração",
+   "visual": "sol",
+   "legenda": "Sustente o *dia inteiro,* como se a cena já fosse real."
+  },
+  {
+   "duracao": 3.6,
+   "secao": "lei da atração",
+   "visual": "ponte",
+   "legenda": "Por fim, leve o que nasceu no *campo mental* para o *mundo físico,*"
+  },
+  {
+   "duracao": 2.45,
+   "secao": "lei da atração",
+   "visual": "dias",
+   "legenda": "com uma *atitude* por dia na direção dela."
+  },
+  {
+   "duracao": 4.0,
+   "secao": "lei da atração",
+   "visual": "engaja",
+   "legenda": "Comente *777* para comprovar que você está determinado a mudar.",
+   "opcoes": {
+    "modo": "palavra"
+   },
+   "legenda_inicio": 0.1,
+   "legenda_fim": 0.7
+  },
+  {
+   "duracao": 3.55,
+   "secao": "lei da atração",
+   "visual": "engaja",
+   "legenda": "E salve este vídeo para praticar *diariamente.*",
+   "opcoes": {
+    "modo": "salve"
+   }
+  }
+ ]
+}

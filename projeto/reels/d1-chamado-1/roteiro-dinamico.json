@@ -1,0 +1,150 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-chamado.wav",
+  "volume_musica": 1.5,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.4,
+   "secao": "o chamado",
+   "visual": "peso",
+   "legenda": "Existe um *incômodo* que você carrega há anos",
+   "rotulo": "você chama de normal",
+   "titulo": "Você chama de *normal*",
+   "tamanho_titulo": 74,
+   "titulo_y": 440
+  },
+  {
+   "duracao": 1.2,
+   "secao": "o chamado",
+   "visual": "multidao",
+   "opcoes": {
+    "estado_publico": "normal",
+    "coracoes": false
+   },
+   "legenda": "e chama de *normal.*"
+  },
+  {
+   "duracao": 2.79,
+   "secao": "o cansaço",
+   "visual": "bateria",
+   "legenda": "Ele aparece num *cansaço* que o sono não resolve,"
+  },
+  {
+   "duracao": 3.14,
+   "secao": "o sorriso",
+   "visual": "mascara",
+   "legenda": "e no *sorriso automático* de quem diz que está tudo bem."
+  },
+  {
+   "duracao": 1.31,
+   "secao": "o chamado",
+   "visual": "peso",
+   "opcoes": {
+    "sumir": true
+   },
+   "legenda": "A gente se *acostuma.*"
+  },
+  {
+   "duracao": 3.35,
+   "secao": "o invisível",
+   "visual": "figura",
+   "opcoes": {
+    "estado": "contorno"
+   },
+   "legenda": "E aquilo a que a gente se acostuma deixa de ser *percebido.*"
+  },
+  {
+   "duracao": 3.21,
+   "secao": "o aviso",
+   "visual": "caixa",
+   "legenda": "Só que a sensação de que a sua vida ficou *pequena* para você"
+  },
+  {
+   "duracao": 1.33,
+   "secao": "o aviso",
+   "visual": "titulo",
+   "legenda": "costuma ser um *aviso.*",
+   "titulo": "um *aviso*",
+   "rotulo": "costuma ser",
+   "tamanho_titulo": 150
+  },
+  {
+   "duracao": 3.73,
+   "secao": "o chamado",
+   "visual": "sino",
+   "legenda": "Nas tradições espirituais, esse aviso tem nome: o *chamado.*"
+  },
+  {
+   "duracao": 4.06,
+   "secao": "caibalion · 1908",
+   "visual": "titulo",
+   "legenda": "O Caibalion, de 1908, ensina a Lei da *Correspondência:*",
+   "titulo": "*Correspondência*",
+   "rotulo": "a lei de hoje",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 2.26,
+   "secao": "correspondência",
+   "visual": "espelho",
+   "legenda": "o que está fora reflete o que está *dentro.*"
+  },
+  {
+   "duracao": 2.84,
+   "secao": "o padrão",
+   "visual": "repete",
+   "legenda": "Se algo na sua vida incomoda de forma *repetida,*"
+  },
+  {
+   "duracao": 2.29,
+   "secao": "por dentro",
+   "visual": "constelacao",
+   "legenda": "vale olhar o que isso mostra por *dentro.*"
+  },
+  {
+   "duracao": 4.05,
+   "secao": "escutar",
+   "visual": "silencio",
+   "legenda": "O primeiro passo é *escutar,* antes de tentar consertar qualquer coisa."
+  },
+  {
+   "duracao": 4.55,
+   "secao": "hoje",
+   "visual": "caderno",
+   "legenda": "Hoje, escreva numa *única frase* aquilo que você vem fingindo que está tudo bem."
+  },
+  {
+   "duracao": 2.9,
+   "secao": "nomear",
+   "visual": "abrir",
+   "legenda": "Quem *nomeia* o incômodo começa a ouvir o *chamado.*"
+  },
+  {
+   "duracao": 2.49,
+   "secao": "expansão",
+   "visual": "expansao",
+   "legenda": "Este perfil fala de *expansão da consciência* toda semana."
+  },
+  {
+   "duracao": 2.09,
+   "secao": "link da bio",
+   "visual": "linkbio",
+   "legenda": "No link da bio, que é *link de afiliada,*"
+  },
+  {
+   "duracao": 5.34,
+   "secao": "o caminho",
+   "visual": "portal",
+   "legenda": "está o programa que eu indico para quem quer seguir por esse caminho.",
+   "opcoes": {
+    "botao": true
+   }
+  }
+ ]
+}

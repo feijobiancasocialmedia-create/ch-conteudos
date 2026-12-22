@@ -1,0 +1,175 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-sem-cta.wav",
+  "musica": "../../musica/trilha-gratidao.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.88,
+   "secao": "gratidão",
+   "visual": "titulo",
+   "legenda": "Aqui está uma técnica de *manifestação* poderosíssima,",
+   "titulo": "Técnica de *manifestação*",
+   "tamanho_titulo": 84,
+   "titulo_y": 560
+  },
+  {
+   "duracao": 2.5,
+   "secao": "gratidão",
+   "visual": "crianca",
+   "legenda": "tão simples que até uma *criança* consegue fazer."
+  },
+  {
+   "duracao": 2.13,
+   "secao": "gratidão",
+   "visual": "titulo",
+   "legenda": "Agradecer pelo que você *já tem.*",
+   "titulo": "*Agradecer*",
+   "rotulo": "o primeiro passo"
+  },
+  {
+   "duracao": 2.67,
+   "secao": "gratidão",
+   "visual": "escada",
+   "legenda": "Por parecer pouco, muita gente *pula* esse passo."
+  },
+  {
+   "duracao": 3.47,
+   "secao": "gratidão",
+   "visual": "falta",
+   "legenda": "E quem vive pedindo mais costuma viver olhando para o que *falta.*"
+  },
+  {
+   "duracao": 2.36,
+   "secao": "gratidão",
+   "visual": "titulo",
+   "legenda": "O Caibalion, de 1908, ensina a Lei da *Vibração:*",
+   "titulo": "Lei da *Vibração*",
+   "rotulo": "caibalion · 1908"
+  },
+  {
+   "duracao": 2.77,
+   "secao": "gratidão",
+   "visual": "ondas",
+   "legenda": "nada está parado, *tudo vibra.*"
+  },
+  {
+   "duracao": 0.86,
+   "secao": "gratidão",
+   "visual": "olho",
+   "legenda": "Para quem estuda o hermetismo,"
+  },
+  {
+   "duracao": 5.92,
+   "secao": "gratidão",
+   "visual": "sintonia",
+   "legenda": "o estado em que você vive hoje dá o *tom* do que você enxerga e escolhe."
+  },
+  {
+   "duracao": 1.43,
+   "secao": "gratidão",
+   "visual": "titulo",
+   "legenda": "Então comece *agora.*",
+   "titulo": "Comece *agora*"
+  },
+  {
+   "duracao": 1.98,
+   "secao": "gratidão",
+   "visual": "itens",
+   "legenda": "Escolha *três* coisas que você já tem."
+  },
+  {
+   "duracao": 1.47,
+   "secao": "gratidão",
+   "visual": "item",
+   "legenda": "A cama onde você dorme,",
+   "opcoes": {
+    "tipo": "cama"
+   }
+  },
+  {
+   "duracao": 1.22,
+   "secao": "gratidão",
+   "visual": "item",
+   "legenda": "a comida na mesa,",
+   "opcoes": {
+    "tipo": "prato"
+   }
+  },
+  {
+   "duracao": 1.68,
+   "secao": "gratidão",
+   "visual": "item",
+   "legenda": "uma pessoa que está com você.",
+   "opcoes": {
+    "tipo": "pessoa"
+   }
+  },
+  {
+   "duracao": 2.61,
+   "secao": "gratidão",
+   "visual": "voz",
+   "legenda": "Agradeça por cada uma delas, *em voz alta,*"
+  },
+  {
+   "duracao": 2.75,
+   "secao": "gratidão",
+   "visual": "calor",
+   "legenda": "e sinta o que o agradecimento desperta no seu *corpo.*"
+  },
+  {
+   "duracao": 1.96,
+   "secao": "gratidão",
+   "visual": "respira",
+   "legenda": "Sinta de verdade, *devagar.*"
+  },
+  {
+   "duracao": 1.81,
+   "secao": "gratidão",
+   "visual": "titulo",
+   "legenda": "É aqui que entra o *acreditar.*",
+   "titulo": "*Acreditar*",
+   "rotulo": "o segundo passo"
+  },
+  {
+   "duracao": 2.82,
+   "secao": "gratidão",
+   "visual": "semente",
+   "legenda": "Acreditar que você já tem o *suficiente* para começar,"
+  },
+  {
+   "duracao": 4.62,
+   "secao": "gratidão",
+   "visual": "constelacao",
+   "legenda": "e que quem se prepara para receber passa a enxergar o que antes passava *despercebido.*"
+  },
+  {
+   "duracao": 2.49,
+   "secao": "gratidão",
+   "visual": "agenda",
+   "legenda": "Faça isso por *sete dias*"
+  },
+  {
+   "duracao": 2.44,
+   "secao": "gratidão",
+   "visual": "expansao",
+   "legenda": "e observe o que muda na sua atenção e nas suas *escolhas.*"
+  },
+  {
+   "duracao": 3.4,
+   "secao": "gratidão",
+   "visual": "engaja",
+   "legenda": "Conte nos comentários as *três coisas* pelas quais você agradece.",
+   "opcoes": {
+    "modo": "comente"
+   },
+   "legenda_inicio": 0.1,
+   "legenda_fim": 0.55
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "config": {
+    "handle": "@codigo.hermetico.777",
+    "cor_destaque": "#E8603C",
+    "fps": 30,
+    "narracao": "audio/voz-tratada.wav",
+    "musica": "../../musica/trilha-chamado.wav",
+    "volume_musica": 1.5,
+    "duck_ratio": 3
+  },
+  "cenas": [
+    {
+      "duracao": 3.89,
+      "secao": "o chamado",
+      "visual": "peso",
+      "legenda": "Existe um *incômodo* que você carrega há anos e chama de *normal.*"
+    },
+    {
+      "duracao": 6.63,
+      "secao": "o chamado",
+      "visual": "mascara",
+      "legenda": "Ele aparece num *cansaço* que o sono não resolve, e no *sorriso automático* de quem diz que está tudo bem."
+    },
+    {
+      "duracao": 6.24,
+      "secao": "o chamado",
+      "visual": "peso",
+      "opcoes": {
+        "sumir": true
+      },
+      "legenda": "A gente se *acostuma.* E aquilo a que a gente se acostuma deixa de ser *percebido.*"
+    },
+    {
+      "duracao": 5.29,
+      "secao": "o aviso",
+      "visual": "caixa",
+      "legenda": "Só que a sensação de que a sua vida ficou *pequena* para você costuma ser um *aviso.*"
+    },
+    {
+      "duracao": 3.34,
+      "secao": "o chamado",
+      "visual": "sino",
+      "legenda": "Nas tradições espirituais, esse aviso tem nome: o *chamado.*"
+    },
+    {
+      "duracao": 8.09,
+      "secao": "correspondência",
+      "visual": "espelho",
+      "legenda": "O Caibalion, de 1908, ensina a Lei da *Correspondência:* o que está fora reflete o que está *dentro.*"
+    },
+    {
+      "duracao": 5.7,
+      "secao": "por dentro",
+      "visual": "constelacao",
+      "legenda": "Se algo na sua vida incomoda de forma repetida, vale olhar o que isso mostra por *dentro.*"
+    },
+    {
+      "duracao": 4.76,
+      "secao": "escutar",
+      "visual": "silencio",
+      "legenda": "O primeiro passo é *escutar,* antes de tentar consertar qualquer coisa."
+    },
+    {
+      "duracao": 4.4,
+      "secao": "hoje",
+      "visual": "caderno",
+      "legenda": "Hoje, escreva numa *única frase* aquilo que você vem fingindo que está tudo bem."
+    },
+    {
+      "duracao": 4.56,
+      "secao": "nomear",
+      "visual": "abrir",
+      "legenda": "Quem *nomeia* o incômodo começa a ouvir o *chamado.*"
+    },
+    {
+      "duracao": 2.79,
+      "secao": "expansão",
+      "visual": "expansao",
+      "legenda": "Este perfil fala de *expansão da consciência* toda semana."
+    },
+    {
+      "duracao": 7.41,
+      "secao": "link da bio",
+      "visual": "linkbio",
+      "legenda": "No link da bio, que é *link de afiliada,* está o programa que eu indico para quem quer seguir por esse caminho."
+    }
+  ]
+}

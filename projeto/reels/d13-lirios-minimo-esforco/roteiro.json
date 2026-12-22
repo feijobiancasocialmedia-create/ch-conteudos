@@ -1,0 +1,163 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-lirios.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.0,
+   "secao": "mínimo esforço",
+   "visual": "noite",
+   "legenda": "Todo mundo já passou a noite *ensaiando*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 1.9,
+   "secao": "mínimo esforço",
+   "visual": "ensaio",
+   "legenda": "um problema que ainda *nem aconteceu.*"
+  },
+  {
+   "duracao": 3.1,
+   "secao": "mínimo esforço",
+   "visual": "montanha",
+   "legenda": "Jesus falou disso no Sermão da Montanha, em *Mateus 6.*",
+   "titulo": "Mateus *6*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 3.2,
+   "secao": "mínimo esforço",
+   "visual": "aves",
+   "legenda": "Ele pede para olharmos as *aves* e os *lírios* do campo,"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "mínimo esforço",
+   "visual": "lirio",
+   "legenda": "que vivem sem se consumir em *preocupação.*"
+  },
+  {
+   "duracao": 2.6,
+   "secao": "mínimo esforço",
+   "visual": "preocupado",
+   "legenda": "E pergunta quem, de tanto se *preocupar,*"
+  },
+  {
+   "duracao": 2.3,
+   "secao": "mínimo esforço",
+   "visual": "acrescenta",
+   "legenda": "consegue *acrescentar* algo à própria vida."
+  },
+  {
+   "duracao": 2.9,
+   "secao": "mínimo esforço",
+   "visual": "abas",
+   "legenda": "Pense num celular com dezenas de *abas abertas.*"
+  },
+  {
+   "duracao": 2.5,
+   "secao": "mínimo esforço",
+   "visual": "abaPreocupa",
+   "legenda": "A preocupação funciona como *aba aberta.*"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "mínimo esforço",
+   "visual": "drenar",
+   "legenda": "Consome *energia* sem resolver nada."
+  },
+  {
+   "duracao": 3.7,
+   "secao": "mínimo esforço",
+   "visual": "titulo",
+   "legenda": "Deepak Chopra chama o caminho contrário de *Lei do Mínimo Esforço.*",
+   "titulo": "Mínimo *Esforço*",
+   "rotulo": "lei de Deepak Chopra",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 3.0,
+   "secao": "mínimo esforço",
+   "visual": "livro7",
+   "legenda": "No livro *As Sete Leis Espirituais do Sucesso.*"
+  },
+  {
+   "duracao": 3.9,
+   "secao": "mínimo esforço",
+   "visual": "atitude",
+   "legenda": "E propõe três atitudes como *aceitar* o momento como ele é,",
+   "opcoes": {
+    "n": 1
+   }
+  },
+  {
+   "duracao": 3.0,
+   "secao": "mínimo esforço",
+   "visual": "atitude",
+   "legenda": "*assumir responsabilidade* pelas próprias escolhas",
+   "opcoes": {
+    "n": 2
+   }
+  },
+  {
+   "duracao": 2.4,
+   "secao": "mínimo esforço",
+   "visual": "atitude",
+   "legenda": "e largar a necessidade de ter *razão.*",
+   "opcoes": {
+    "n": 3
+   }
+  },
+  {
+   "duracao": 3.5,
+   "secao": "mínimo esforço",
+   "visual": "acao",
+   "legenda": "Repare que as aves procuram *alimento* e os lírios *crescem.*"
+  },
+  {
+   "duracao": 1.4,
+   "secao": "mínimo esforço",
+   "visual": "titulo",
+   "legenda": "Ninguém ali está *parado.*",
+   "titulo": "Ninguém está *parado*",
+   "rotulo": "",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 2.35,
+   "secao": "mínimo esforço",
+   "visual": "incomoda",
+   "legenda": "Então escolha hoje algo que está lhe *incomodando*"
+  },
+  {
+   "duracao": 3.45,
+   "secao": "mínimo esforço",
+   "visual": "degrau",
+   "legenda": "e defina só o *próximo passo* possível para resolver."
+  },
+  {
+   "duracao": 2.7,
+   "secao": "mínimo esforço",
+   "visual": "engaja",
+   "legenda": "Comente neste vídeo o que mais tem abalado sua *fé,*",
+   "opcoes": {
+    "modo": "comente"
+   }
+  },
+  {
+   "duracao": 6.3,
+   "secao": "mínimo esforço",
+   "visual": "engaja",
+   "legenda": "e envie para alguém que você conhece que está *sobrecarregado,* que precisa aprender isso.",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}

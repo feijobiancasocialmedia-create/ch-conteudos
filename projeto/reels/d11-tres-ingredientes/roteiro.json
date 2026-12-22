@@ -1,0 +1,152 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-manifestar.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 1.8,
+   "secao": "manifestação",
+   "visual": "verbo",
+   "legenda": "O *Verbo* se fez carne.",
+   "soco": 0.05
+  },
+  {
+   "duracao": 4.8,
+   "secao": "manifestação",
+   "visual": "ingredientes",
+   "legenda": "E existem *três ingredientes* que muita gente deixa de fora quando tenta manifestar."
+  },
+  {
+   "duracao": 1.5,
+   "secao": "manifestação",
+   "visual": "titulo",
+   "legenda": "Primeiro, a *fé.*",
+   "titulo": "Primeiro: *Fé*",
+   "rotulo": "ingrediente 1",
+   "tamanho_titulo": 112
+  },
+  {
+   "duracao": 3.1,
+   "secao": "manifestação",
+   "visual": "mostarda",
+   "legenda": "Jesus falou de uma fé do tamanho de um *grão de mostarda.*"
+  },
+  {
+   "duracao": 4.3,
+   "secao": "manifestação",
+   "visual": "pesos3",
+   "legenda": "Do outro lado está o *medo* da perda, de não ter, de não conseguir."
+  },
+  {
+   "duracao": 3.3,
+   "secao": "manifestação",
+   "visual": "titulo",
+   "legenda": "Pela lei da *vibração,* uma das doze leis universais,",
+   "titulo": "Lei da *Vibração*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 4.1,
+   "secao": "manifestação",
+   "visual": "diapasao",
+   "legenda": "o que você sente de forma *sustentada* influencia o que você vive."
+  },
+  {
+   "duracao": 1.5,
+   "secao": "manifestação",
+   "visual": "titulo",
+   "legenda": "Segundo, o *desejo.*",
+   "titulo": "Segundo: *Desejo*",
+   "rotulo": "ingrediente 2",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 3.3,
+   "secao": "manifestação",
+   "visual": "salmo",
+   "legenda": "O *Salmo 37* fala dos desejos do coração."
+  },
+  {
+   "duracao": 3.2,
+   "secao": "manifestação",
+   "visual": "titulo",
+   "legenda": "E Deepak Chopra, na lei da *intenção e do desejo,*",
+   "titulo": "Intenção e *Desejo*",
+   "rotulo": "lei de Deepak Chopra",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 2.5,
+   "secao": "manifestação",
+   "visual": "direciona",
+   "legenda": "ensina que a intenção *direciona* a energia."
+  },
+  {
+   "duracao": 4.9,
+   "secao": "manifestação",
+   "visual": "chama",
+   "legenda": "Lembre da última vez que você desejou algo de verdade e traga esse *fogo* de volta."
+  },
+  {
+   "duracao": 2.1,
+   "secao": "manifestação",
+   "visual": "titulo",
+   "legenda": "Terceiro, a *palavra* falada.",
+   "titulo": "Terceiro: *Palavra*",
+   "rotulo": "ingrediente 3",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 3.8,
+   "secao": "manifestação",
+   "visual": "boca",
+   "legenda": "Provérbios diz que a *vida* e a *morte* estão no poder da língua."
+  },
+  {
+   "duracao": 2.9,
+   "secao": "manifestação",
+   "visual": "titulo",
+   "legenda": "Para a lei da *ação inspirada,* não basta desejar.",
+   "titulo": "Ação *Inspirada*",
+   "rotulo": "uma das 12 leis universais",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 4.0,
+   "secao": "manifestação",
+   "visual": "passo1",
+   "legenda": "É preciso agir de forma alinhada. E a fala é o *primeiro passo.*"
+  },
+  {
+   "duracao": 4.9,
+   "secao": "manifestação",
+   "visual": "trespilares",
+   "legenda": "*Fé, desejo* e *palavra* juntos sustentam a lei da *atração.*"
+  },
+  {
+   "duracao": 1.2,
+   "secao": "manifestação",
+   "visual": "engaja",
+   "legenda": "Salve este vídeo",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 3.8,
+   "secao": "manifestação",
+   "visual": "engaja",
+   "legenda": "e envie para alguém que está tentando *manifestar.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-sem-cta.wav",
+  "musica": "../../musica/trilha-correspondencia.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.12,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "Existe um jogo de *palavras* que ajuda a lembrar uma lei muito antiga,",
+   "titulo": "Jogo de *palavras*",
+   "tamanho_titulo": 96,
+   "titulo_y": 600
+  },
+  {
+   "duracao": 2.34,
+   "secao": "correspondência",
+   "visual": "palavra",
+   "legenda": "universo, você ao *inverso.*"
+  },
+  {
+   "duracao": 2.34,
+   "secao": "correspondência",
+   "visual": "latim",
+   "legenda": "A origem da palavra é outra, vem do *latim,*"
+  },
+  {
+   "duracao": 1.94,
+   "secao": "correspondência",
+   "visual": "selo",
+   "legenda": "mas o jogo tem uma lógica *hermética.*"
+  },
+  {
+   "duracao": 3.74,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "O Caibalion, de 1908, ensina a Lei da *Correspondência.*",
+   "titulo": "Lei da *Correspondência*",
+   "rotulo": "caibalion · 1908",
+   "tamanho_titulo": 80
+  },
+  {
+   "duracao": 2.26,
+   "secao": "correspondência",
+   "visual": "corresp",
+   "legenda": "O que está *dentro* corresponde ao que está *fora.*"
+  },
+  {
+   "duracao": 3.82,
+   "secao": "correspondência",
+   "visual": "espelhofig",
+   "legenda": "Pense em um *espelho.* Ele devolve o que está diante dele, só que *invertido.*"
+  },
+  {
+   "duracao": 1.5,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "A vida funciona *parecido.*",
+   "titulo": "A vida funciona *parecido*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 2.9,
+   "secao": "correspondência",
+   "visual": "carrega",
+   "legenda": "O que você carrega por dentro, seus pensamentos e *crenças,*"
+  },
+  {
+   "duracao": 2.46,
+   "secao": "correspondência",
+   "visual": "volta",
+   "legenda": "volta por fora, no que você *nota* e *escolhe.*"
+  },
+  {
+   "duracao": 1.68,
+   "secao": "correspondência",
+   "visual": "rua",
+   "legenda": "Duas pessoas andam pela mesma *rua.*"
+  },
+  {
+   "duracao": 2.62,
+   "secao": "correspondência",
+   "visual": "ruamedo",
+   "legenda": "Uma está com medo e vê *perigo* em cada esquina."
+  },
+  {
+   "duracao": 2.5,
+   "secao": "correspondência",
+   "visual": "ruacalma",
+   "legenda": "A outra está tranquila e vê a *padaria aberta.*"
+  },
+  {
+   "duracao": 1.04,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "A rua é a *mesma.*",
+   "titulo": "A rua é a *mesma*",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 0.92,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "Muda *quem olha.*",
+   "titulo": "Muda *quem olha*",
+   "tamanho_titulo": 110
+  },
+  {
+   "duracao": 2.44,
+   "secao": "correspondência",
+   "visual": "palavra",
+   "legenda": "Por isso, universo, você ao *inverso.*",
+   "opcoes": {
+    "fim": true
+   }
+  },
+  {
+   "duracao": 1.7,
+   "secao": "correspondência",
+   "visual": "janela",
+   "legenda": "O seu *dentro,* visto de *fora.*"
+  },
+  {
+   "duracao": 3.44,
+   "secao": "correspondência",
+   "visual": "pe",
+   "legenda": "Antes de colocar o pé no chão, a sua mente já escolhe um *tom* para o dia."
+  },
+  {
+   "duracao": 3.38,
+   "secao": "correspondência",
+   "visual": "tres",
+   "legenda": "Amanhã, antes de levantar, respire fundo *três vezes* e diga:"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "correspondência",
+   "visual": "titulo",
+   "legenda": "Hoje eu começo o dia do *meu jeito.*",
+   "titulo": "Hoje eu começo o dia do *meu jeito*",
+   "tamanho_titulo": 80,
+   "titulo_y": 700
+  },
+  {
+   "duracao": 3.28,
+   "secao": "correspondência",
+   "visual": "pagina7",
+   "legenda": "Faça por *sete dias* e anote o que você percebe de diferente."
+  },
+  {
+   "duracao": 6.005,
+   "secao": "correspondência",
+   "visual": "enviar",
+   "legenda": "E envia esse vídeo para alguém que você gosta muito, para que ela também possa *mudar seus hábitos.*",
+   "opcoes": {
+    "semBotao": true
+   }
+  }
+ ]
+}

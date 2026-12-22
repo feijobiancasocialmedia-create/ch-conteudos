@@ -1,0 +1,204 @@
+{
+  "config": {
+    "handle": "@codigo.hermetico.777",
+    "cor_destaque": "#E8603C",
+    "fps": 30,
+    "narracao": "audio/voz-tratada-v2.wav",
+    "musica": "../../musica/trilha-espiritual-b.wav",
+    "volume_musica": 1.5,
+    "duck_ratio": 3
+  },
+  "cenas": [
+    {
+      "duracao": 4.22,
+      "secao": "caibalion · 1908",
+      "visual": "olho",
+      "legenda": "O Caibalion, de 1908, ensina a Lei da *Correspondência:*"
+    },
+    {
+      "duracao": 2.93,
+      "secao": "correspondência",
+      "visual": "figura",
+      "opcoes": {
+        "sombra": true
+      },
+      "legenda": "o que está em *cima* é como o que está *embaixo.*"
+    },
+    {
+      "duracao": 4.38,
+      "secao": "em palavras simples",
+      "visual": "titulo",
+      "rotulo": "correspondência",
+      "titulo": "por *dentro* e por *fora*",
+      "legenda": "Em palavras simples, o que existe *por dentro* aparece *por fora.*"
+    },
+    {
+      "duracao": 4.88,
+      "secao": "no instagram",
+      "visual": "conexoes",
+      "opcoes": {
+        "itens": [
+          {
+            "texto": "trabalho",
+            "sub": "por dentro",
+            "icone": "estrela"
+          },
+          {
+            "texto": "perfil",
+            "sub": "por fora",
+            "icone": "perfil"
+          }
+        ]
+      },
+      "legenda": "No Instagram, por dentro está o seu *trabalho*, e por fora está o seu *perfil.*"
+    },
+    {
+      "duracao": 4.19,
+      "secao": "no instagram",
+      "visual": "multidao",
+      "opcoes": {
+        "estado_publico": "normal",
+        "coracoes": false
+      },
+      "legenda": "Quem chega só vê o *perfil*, e conclui o resto a partir dele."
+    },
+    {
+      "duracao": 5.39,
+      "secao": "na prática",
+      "visual": "conexoes",
+      "opcoes": {
+        "itens": [
+          {
+            "texto": "perfil",
+            "sub": "por fora",
+            "icone": "perfil"
+          },
+          {
+            "texto": "trabalho",
+            "sub": "por dentro",
+            "icone": "estrela"
+          },
+          {
+            "texto": "quem chega",
+            "sub": "conclui",
+            "icone": "voz"
+          }
+        ]
+      },
+      "legenda": "Perfil vago por fora faz quem chega concluir que o trabalho é *vago por dentro.*"
+    },
+    {
+      "duracao": 3.33,
+      "secao": "a bio",
+      "visual": "numero",
+      "opcoes": {
+        "numero": "150",
+        "rotulo": "caracteres na bio"
+      },
+      "legenda": "O Instagram te dá *150 caracteres* para a bio,"
+    },
+    {
+      "duracao": 4.02,
+      "secao": "a bio",
+      "visual": "perfil",
+      "opcoes": {
+        "bio": [
+          "Desperte o seu potencial",
+          "Transforme a sua vida",
+          "Link abaixo"
+        ],
+        "destaques": [
+          "Sobre",
+          "Frases",
+          "Eu",
+          "Link"
+        ]
+      },
+      "legenda": "e muita gente gasta todos com uma frase que serve para *qualquer pessoa,*"
+    },
+    {
+      "duracao": 2.54,
+      "secao": "a bio",
+      "visual": "lista",
+      "opcoes": {
+        "itens": [
+          "Desperte o seu potencial",
+          "Transforme a sua vida"
+        ]
+      },
+      "legenda": "como *desperte* o seu potencial."
+    },
+    {
+      "duracao": 3.65,
+      "secao": "a bio",
+      "visual": "multidao",
+      "opcoes": {
+        "estado_publico": "apagada",
+        "coracoes": false
+      },
+      "legenda": "Quem lê não descobre o que você *faz*, nem *para quem.*"
+    },
+    {
+      "duracao": 5.02,
+      "secao": "sem culpa",
+      "visual": "figura",
+      "opcoes": {
+        "estado": "contorno"
+      },
+      "legenda": "A culpa não é sua, porque ninguém ensina a bio como a *primeira conversa de venda.*"
+    },
+    {
+      "duracao": 4.09,
+      "secao": "na prática",
+      "visual": "titulo",
+      "rotulo": "antes do próximo post",
+      "titulo": "revise a bio com *três perguntas*",
+      "legenda": "Antes do próximo post, revise a bio com *três perguntas:*"
+    },
+    {
+      "duracao": 5.68,
+      "secao": "na prática",
+      "visual": "lista",
+      "opcoes": {
+        "itens": [
+          "Quem eu ajudo",
+          "O que muda para ela",
+          "Próximo passo do convite"
+        ]
+      },
+      "legenda": "quem eu *ajudo*, o que *muda* para essa pessoa e qual é o próximo *passo* do convite."
+    },
+    {
+      "duracao": 5.16,
+      "secao": "a venda",
+      "visual": "chat",
+      "opcoes": {
+        "mensagens": [
+          {
+            "de": "lead",
+            "texto": "Vi o seu perfil e entendi o que você faz"
+          },
+          {
+            "de": "voce",
+            "texto": "Que bom, me conta o que você precisa"
+          }
+        ]
+      },
+      "legenda": "A venda começa *antes da conversa.* Começa no que o seu perfil mostra."
+    },
+    {
+      "duracao": 5.87,
+      "secao": "siga",
+      "visual": "cta",
+      "opcoes": {
+        "botao": "seguir o perfil",
+        "passos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "legenda": "Se você quer aplicar as *Leis Herméticas* na comunicação do seu negócio, siga este perfil."
+    }
+  ]
+}

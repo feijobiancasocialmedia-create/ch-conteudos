@@ -1,0 +1,144 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#E8603C",
+  "fps": 30,
+  "narracao": "audio/voz-tratada.wav",
+  "musica": "../../musica/trilha-espiritual-a.wav",
+  "volume_musica": 1.5,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.58,
+   "secao": "caibalion · 1908",
+   "visual": "olho",
+   "legenda": "O Caibalion, de 1908, ensina a Lei da *Correspondência:*"
+  },
+  {
+   "duracao": 2.45,
+   "secao": "correspondência",
+   "visual": "figura",
+   "opcoes": {
+    "sombra": true
+   },
+   "legenda": "o que está em *cima* é como o que está *embaixo.*"
+  },
+  {
+   "duracao": 4.56,
+   "secao": "para você",
+   "visual": "titulo",
+   "rotulo": "mentora · especialista · empresário",
+   "titulo": "e o seu *Instagram*",
+   "legenda": "Mas você, que é mentora, especialista ou empresário, pode se *perguntar:*"
+  },
+  {
+   "duracao": 3.52,
+   "secao": "para você",
+   "visual": "chat",
+   "opcoes": {
+    "mensagens": [
+     {
+      "de": "lead",
+      "texto": "O que isso tem a ver com o meu Instagram"
+     },
+     {
+      "de": "voce",
+      "texto": "Eu te explico"
+     }
+    ]
+   },
+   "legenda": "o que isso tem a ver com o meu *Instagram?* Eu te explico."
+  },
+  {
+   "duracao": 4.63,
+   "secao": "na prática",
+   "visual": "conexoes",
+   "opcoes": {
+    "itens": [
+     {
+      "texto": "perfil",
+      "sub": "por fora",
+      "icone": "perfil"
+     },
+     {
+      "texto": "trabalho",
+      "sub": "por dentro",
+      "icone": "estrela"
+     },
+     {
+      "texto": "quem chega",
+      "sub": "conclui",
+      "icone": "voz"
+     }
+    ]
+   },
+   "legenda": "Perfil vago por fora faz quem chega concluir que o trabalho é *vago por dentro.*"
+  },
+  {
+   "duracao": 3.32,
+   "secao": "a bio",
+   "visual": "numero",
+   "opcoes": {
+    "numero": "150",
+    "rotulo": "caracteres na bio"
+   },
+   "legenda": "O Instagram te dá *150 caracteres* para a sua bio,"
+  },
+  {
+   "duracao": 3.54,
+   "secao": "a bio",
+   "visual": "perfil",
+   "opcoes": {
+    "bio": [
+     "Desperte o seu potencial",
+     "Transforme a sua vida",
+     "Link abaixo"
+    ],
+    "destaques": [
+     "Sobre",
+     "Frases",
+     "Eu",
+     "Link"
+    ]
+   },
+   "legenda": "e você gasta todos com uma frase que serve para *qualquer pessoa.*"
+  },
+  {
+   "duracao": 4.08,
+   "secao": "a bio",
+   "visual": "lista",
+   "opcoes": {
+    "itens": [
+     "Desperte o seu potencial",
+     "Transforme a sua vida"
+    ]
+   },
+   "legenda": "Como, por exemplo, *desperte* o seu potencial, *transforme* a sua vida."
+  },
+  {
+   "duracao": 3.54,
+   "secao": "a bio",
+   "visual": "multidao",
+   "opcoes": {
+    "estado_publico": "apagada",
+    "coracoes": false
+   },
+   "legenda": "Quem lê isso não descobre o que você *faz*, nem *para quem.*"
+  },
+  {
+   "duracao": 6.56,
+   "secao": "siga",
+   "visual": "cta",
+   "opcoes": {
+    "botao": "seguir o perfil",
+    "passos": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "legenda": "Se você quer aplicar as *Leis Herméticas* na comunicação do seu negócio, siga este perfil."
+  }
+ ]
+}

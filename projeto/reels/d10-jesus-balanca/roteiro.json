@@ -1,0 +1,116 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-balanca.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 4.6,
+   "secao": "causa e efeito",
+   "visual": "aponta",
+   "legenda": "No Evangelho de Mateus, ele diz que com o *juízo* com que você julga será julgado",
+   "titulo": "Mateus *7:2*",
+   "tamanho_titulo": 84,
+   "soco": 0.05
+  },
+  {
+   "duracao": 3.4,
+   "secao": "causa e efeito",
+   "visual": "medida",
+   "legenda": "e com a *medida* com que você mede, será medido."
+  },
+  {
+   "duracao": 3.5,
+   "secao": "causa e efeito",
+   "visual": "regua",
+   "legenda": "Jesus aponta para a *régua* que você carrega na mão todos os dias"
+  },
+  {
+   "duracao": 4.2,
+   "secao": "causa e efeito",
+   "visual": "avalia",
+   "legenda": "para avaliar as *pessoas,* os *resultados* e a si mesmo."
+  },
+  {
+   "duracao": 2.6,
+   "secao": "causa e efeito",
+   "visual": "titulo",
+   "legenda": "Entre as doze leis universais,",
+   "titulo": "As *12* leis universais",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 3.0,
+   "secao": "causa e efeito",
+   "visual": "dominos",
+   "legenda": "também é conhecido como lei de *causa e efeito.*",
+   "titulo": "Causa e *Efeito*",
+   "tamanho_titulo": 88
+  },
+  {
+   "duracao": 3.7,
+   "secao": "causa e efeito",
+   "visual": "pedralago",
+   "legenda": "A lei ensina que toda *ação* produz *consequências*"
+  },
+  {
+   "duracao": 3.6,
+   "secao": "causa e efeito",
+   "visual": "torre",
+   "legenda": "e que aquilo que fazemos participa da *construção* do que experimentamos."
+  },
+  {
+   "duracao": 4.3,
+   "secao": "causa e efeito",
+   "visual": "martelo",
+   "legenda": "Perceba o detalhe, o *julgamento* também é uma *ação.*"
+  },
+  {
+   "duracao": 5.2,
+   "secao": "causa e efeito",
+   "visual": "itens3",
+   "legenda": "Cada *comparação cruel,* cada *conclusão apressada* sobre alguém, cada *cobrança sem fim*"
+  },
+  {
+   "duracao": 3.6,
+   "secao": "causa e efeito",
+   "visual": "entalhe",
+   "legenda": "é uma escolha que treina a sua própria *régua.*"
+  },
+  {
+   "duracao": 4.8,
+   "secao": "causa e efeito",
+   "visual": "vinteequatro",
+   "legenda": "Por isso, observe os seus *julgamentos* por 24 horas todos os dias"
+  },
+  {
+   "duracao": 4.2,
+   "secao": "causa e efeito",
+   "visual": "vira",
+   "legenda": "e a cada um pergunte que parte dele também fala de *você.*"
+  },
+  {
+   "duracao": 2.7,
+   "secao": "causa e efeito",
+   "visual": "engaja",
+   "legenda": "Salve este vídeo para fazer este exercício *amanhã*",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 6.2,
+   "secao": "causa e efeito",
+   "visual": "engaja",
+   "legenda": "e curta este vídeo para este conhecimento chegar a *mais pessoas.*",
+   "opcoes": {
+    "modo": "curta"
+   }
+  }
+ ]
+}
