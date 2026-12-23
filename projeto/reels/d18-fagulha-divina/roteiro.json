@@ -1,0 +1,152 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-fagulha.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.9,
+   "secao": "fagulha",
+   "visual": "f18fagulha",
+   "legenda": "Dentro de você existe uma *fagulha divina,*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 3.3,
+   "secao": "fagulha",
+   "visual": "f18nomes3",
+   "legenda": "*Espírito Santo,* *fagulha divina,* *individuação.*"
+  },
+  {
+   "duracao": 2.6,
+   "secao": "fagulha",
+   "visual": "titulo",
+   "legenda": "Não importa o *nome* que cada tradição dá a isso.",
+   "titulo": "Não importa o *nome*",
+   "rotulo": "",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 2.0,
+   "secao": "fagulha",
+   "visual": "titulo",
+   "legenda": "Segundo o *Gênesis 2:7,*",
+   "titulo": "Gênesis *2:7*",
+   "rotulo": "",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 3.2,
+   "secao": "fagulha",
+   "visual": "f18criacao",
+   "legenda": "Deus formou o homem do *pó da terra* e soprou nas suas narinas"
+  },
+  {
+   "duracao": 3.2,
+   "secao": "fagulha",
+   "visual": "f18folego",
+   "legenda": "o *fôlego da vida.* Primeiro o corpo, depois o *sopro.*"
+  },
+  {
+   "duracao": 5.3,
+   "secao": "fagulha",
+   "visual": "f18culturas",
+   "legenda": "Várias *culturas* e *estudiosos* de épocas diferentes dizem a mesma coisa com palavras diferentes."
+  },
+  {
+   "duracao": 3.9,
+   "secao": "fagulha",
+   "visual": "f18dentronos",
+   "legenda": "Existe uma *energia,* um *sopro,* algo *divino* dentro de nós."
+  },
+  {
+   "duracao": 5.0,
+   "secao": "fagulha",
+   "visual": "f18acessa",
+   "legenda": "E muitos concluem que, quando a pessoa *acessa* isso, percebe o *potencial imenso* que tem"
+  },
+  {
+   "duracao": 2.8,
+   "secao": "fagulha",
+   "visual": "f18supremo",
+   "legenda": "e que existe algo *supremo* que criou tudo isso."
+  },
+  {
+   "duracao": 2.6,
+   "secao": "fagulha",
+   "visual": "livro7",
+   "legenda": "Entre as *sete leis espirituais* de Deepak Chopra,"
+  },
+  {
+   "duracao": 2.1,
+   "secao": "fagulha",
+   "visual": "titulo",
+   "legenda": "a lei da *potencialidade pura*",
+   "titulo": "Potencialidade *Pura*",
+   "rotulo": "lei de Deepak Chopra",
+   "tamanho_titulo": 92
+  },
+  {
+   "duracao": 4.3,
+   "secao": "fagulha",
+   "visual": "f18essencia",
+   "legenda": "ensina que a nossa essência é *consciência* e que ela carrega um *potencial ilimitado.*"
+  },
+  {
+   "duracao": 1.8,
+   "secao": "fagulha",
+   "visual": "titulo",
+   "legenda": "Isso vale para você *hoje.*",
+   "titulo": "Vale para você *hoje*",
+   "rotulo": "",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 2.8,
+   "secao": "fagulha",
+   "visual": "f18celular",
+   "legenda": "Pense num celular com a *bateria cheia* e a *tela apagada.*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "fagulha",
+   "visual": "f18celular2",
+   "legenda": "A energia está lá, só que ninguém a *usa.* Faça isso."
+  },
+  {
+   "duracao": 2.3,
+   "secao": "fagulha",
+   "visual": "f18silencio",
+   "legenda": "Assista este vídeo novamente em *silêncio,*"
+  },
+  {
+   "duracao": 2.9,
+   "secao": "fagulha",
+   "visual": "f18maopeito",
+   "legenda": "com a *mão no peito,* só percebendo a sua *respiração.*"
+  },
+  {
+   "duracao": 3.0,
+   "secao": "fagulha",
+   "visual": "engaja",
+   "legenda": "E *salve* este vídeo para repetir este exercício sempre.",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 3.52,
+   "secao": "fagulha",
+   "visual": "engaja",
+   "legenda": "*Envie* este vídeo para alguém que precisa lembrar do próprio *potencial.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}

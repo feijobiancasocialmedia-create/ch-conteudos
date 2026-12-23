@@ -2033,6 +2033,79 @@ V.juntos = (t, o) => {
   return s;
 };
 
+/* ---- Dia 18: fagulha divina ---- */
+const F18FONE = (acc, ch, glow) => `<circle cx="540" cy="1000" r="${330 + 20 * glow}" fill="${acc}" opacity="${.1 + .12 * glow}" filter="url(#blurG)"/><rect x="390" y="720" width="300" height="560" rx="44" fill="#0c0b0a" stroke="#cfc6bb" stroke-width="7"/><rect x="480" y="740" width="120" height="14" rx="7" fill="#2a2623"/>` + (ch ? `<rect x="450" y="960" width="180" height="84" rx="12" fill="none" stroke="${acc}" stroke-width="7"/><rect x="456" y="966" width="${168 * ch}" height="72" rx="7" fill="${acc}" opacity=".85"/><rect x="630" y="988" width="14" height="28" rx="4" fill="${acc}"/>` : "");
+V.f18fagulha = (t, o) => {
+  const acc = ACC(), e = ap(t, 0, .4), g = clamp((t - .3) / 1.5); let s = PS(540, 1260, 3.4, "#cfc6bb", e);
+  s += `<circle cx="540" cy="1030" r="${40 + 170 * g}" fill="${acc}" opacity="${.22 * g}" filter="url(#blurG)"/>` + ESTRELA(540, 1030, 18 + 16 * g + 3 * Math.sin(t * 6), acc, e);
+  for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + t * .6, r = 70 + 60 * g; s += `<circle cx="${540 + Math.cos(a) * r}" cy="${1030 + Math.sin(a) * r}" r="3.5" fill="${acc}" opacity="${.7 * g}"/>`; }
+  return s;
+};
+V.f18nomes3 = (t, o) => {
+  const acc = ACC(); let s = "";
+  [["ESPÍRITO SANTO", 0, 780], ["FAGULHA DIVINA", 1.0, 960], ["INDIVIDUAÇÃO", 2.0, 1140]].forEach(([w, ts, y]) => { const a = ap(t, ts, .35);
+    s += `<g opacity="${a}" transform="translate(0,${(1 - a) * 26})"><rect x="150" y="${y}" width="780" height="130" rx="16" fill="#14110f" stroke="${acc}" stroke-width="5"/>` + ESTRELA(225, y + 65, 26, acc, 1) + `<text x="590" y="${y + 80}" text-anchor="middle" ${MONO} font-size="42" letter-spacing="7" fill="#f3ede6">${w}</text></g>`; });
+  return s;
+};
+V.f18criacao = (t, o) => {
+  const acc = ACC(), g = clamp(t / 2.4); let s = `<path d="M160 1270 Q540 1190 920 1270Z" fill="#3a3027" stroke="#6d6762" stroke-width="3"/>`;
+  for (let i = 0; i < 26; i++) { const p = ((t * .45 + i / 26) % 1), x0 = 200 + (i * 137) % 680; s += `<circle cx="${x0 + (540 - x0) * p}" cy="${1250 - p * 340}" r="${3 + i % 3}" fill="#a58f76" opacity="${(1 - p) * .9}"/>`; }
+  return s + PS(540, 1250, 3.0, "#a58f76", g * .95) + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="#9c958e">PÓ DA TERRA</text>`;
+};
+V.f18folego = (t, o) => {
+  const acc = ACC(), g = clamp((t - 1) / 1.6); let s = PS(540, 1260, 3.2, "#cfc6bb", 1);
+  for (let i = 0; i < 14; i++) { const p = ((t * .5 + i / 14) % 1); s += `<circle cx="${940 - 370 * p}" cy="${850 + 70 * p + 28 * Math.sin(p * 9 + i)}" r="${6 - 3 * p}" fill="${acc}" opacity="${Math.sin(3.14 * p) * .9}"/>`; }
+  s += `<circle cx="540" cy="1040" r="${30 + 150 * g}" fill="${acc}" opacity="${.25 * g}" filter="url(#blurG)"/>` + ESTRELA(540, 1040, 14 + 14 * g, acc, g);
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="${acc}" opacity="${ap(t, 1.4, .5)}">O SOPRO</text>`;
+};
+V.f18culturas = (t, o) => {
+  const acc = ACC(); let s = `<circle cx="540" cy="1010" r="150" fill="${acc}" opacity=".14" filter="url(#blurG)"/>` + ESTRELA(540, 1010, 56, acc, 1);
+  const G = [(x, y) => `<path d="M${x} ${y - 46} v92 M${x - 34} ${y - 10} h68" stroke="#f3ede6" stroke-width="9" stroke-linecap="round"/>`, (x, y) => `<circle cx="${x}" cy="${y}" r="40" fill="none" stroke="#f3ede6" stroke-width="8"/><circle cx="${x}" cy="${y}" r="8" fill="#f3ede6"/>`, (x, y) => `<path d="M${x} ${y - 46} L${x + 44} ${y + 34} L${x - 44} ${y + 34}Z" fill="none" stroke="#f3ede6" stroke-width="8" stroke-linejoin="round"/>`, (x, y) => `<path d="M${x} ${y - 48} L${x + 40} ${y} L${x} ${y + 48} L${x - 40} ${y}Z" fill="none" stroke="#f3ede6" stroke-width="8" stroke-linejoin="round"/>`, (x, y) => `<path d="M${x} ${y + 46} C${x - 44} ${y + 10} ${x - 14} ${y - 20} ${x} ${y - 50} C${x + 14} ${y - 20} ${x + 44} ${y + 10} ${x} ${y + 46}Z" fill="none" stroke="#f3ede6" stroke-width="8"/>`];
+  for (let i = 0; i < 5; i++) { const a = ap(t, .2 + i * .6, .4), an = -1.57 + i / 5 * 6.283, x = 540 + Math.cos(an) * 300, y = 1010 + Math.sin(an) * 300; s += `<g opacity="${a}"><line x1="540" y1="1010" x2="${x}" y2="${y}" stroke="${acc}" stroke-width="3" opacity=".5"/><circle cx="${x}" cy="${y}" r="76" fill="#14110f" stroke="${acc}" stroke-width="5"/>${G[i](x, y)}</g>`; }
+  return s;
+};
+V.f18dentronos = (t, o) => {
+  const acc = ACC(); let s = PS(540, 1280, 3.0, "#cfc6bb", 1) + `<circle cx="540" cy="1050" r="${120 + 14 * Math.sin(t * 3)}" fill="${acc}" opacity=".22" filter="url(#blurG)"/>` + ESTRELA(540, 1050, 30, acc, 1);
+  [["ENERGIA", .2, 190, 840], ["SOPRO", 1.2, 890, 960], ["DIVINO", 2.3, 190, 1080]].forEach(([w, ts, x, y]) => { const a = ap(t, ts, .4); s += `<g opacity="${a}"><text x="${x}" y="${y}" text-anchor="middle" ${MONO} font-size="34" letter-spacing="8" fill="${acc}">${w}</text><line x1="${x > 540 ? x - 90 : x + 90}" y1="${y - 10}" x2="${x > 540 ? 640 : 440}" y2="${1040}" stroke="${acc}" stroke-width="2" opacity=".5"/></g>`; });
+  return s;
+};
+V.f18acessa = (t, o) => {
+  const acc = ACC(), d = easeInOut(clamp((t - .6) / 2)); let s = `<circle cx="540" cy="1000" r="${120 + 260 * d}" fill="${acc}" opacity="${.12 + .2 * d}" filter="url(#blurG)"/><rect x="340" y="720" width="400" height="520" rx="12" fill="${acc}" opacity="${.15 + .5 * d}"/>`;
+  s += `<rect x="${340 - 200 * d}" y="720" width="200" height="520" fill="#14110f" stroke="#6d6762" stroke-width="5"/><rect x="${540 + 200 * d}" y="720" width="200" height="520" fill="#14110f" stroke="#6d6762" stroke-width="5"/>`;
+  for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; s += `<line x1="540" y1="980" x2="${540 + Math.cos(a) * (200 + 300 * d)}" y2="${980 + Math.sin(a) * (200 + 300 * d)}" stroke="${acc}" stroke-width="3" opacity="${.5 * d}"/>`; }
+  return s + PS(540, 1270, 1.7, "#f3ede6", 1);
+};
+V.f18supremo = (t, o) => {
+  const acc = ACC(), e = ap(t, 0, .4); let s = `<circle cx="540" cy="860" r="${150 + 12 * Math.sin(t * 2)}" fill="${acc}" opacity=".2" filter="url(#blurG)"/>`;
+  for (let i = 0; i < 16; i++) { const a = i / 16 * 6.283 + t * .2; s += `<line x1="540" y1="860" x2="${540 + Math.cos(a) * 330}" y2="${860 + Math.sin(a) * 330}" stroke="${acc}" stroke-width="2" opacity=".18"/>`; }
+  s += ESTRELA(540, 860, 90, acc, e);
+  for (let i = 0; i < 14; i++) { const a = ap(t, .3 + i * .15, .3), x = 120 + (i * 211) % 840, y = 1010 + (i * 97) % 250; s += `<circle cx="${x}" cy="${y}" r="${5 + i % 4 * 5}" fill="${i % 3 ? "#cfc6bb" : acc}" opacity="${a * .85}"/>`; }
+  return s;
+};
+V.f18essencia = (t, o) => {
+  const acc = ACC(); let s = "";
+  for (let i = 0; i < 5; i++) { const p = ((t * .3 + i / 5) % 1); s += `<circle cx="540" cy="1000" r="${130 + p * 330}" fill="none" stroke="${acc}" stroke-width="4" opacity="${(1 - p) * .7}"/>`; }
+  s += `<circle cx="540" cy="1000" r="130" fill="#14110f" stroke="${acc}" stroke-width="7"/><circle cx="540" cy="1000" r="170" fill="${acc}" opacity=".12" filter="url(#blurG)"/><text x="540" y="1008" text-anchor="middle" ${MONO} font-size="25" letter-spacing="3" fill="#f3ede6">CONSCIÊNCIA</text>`;
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="9" fill="${acc}" opacity="${ap(t, 2.4, .5)}">POTENCIAL ILIMITADO</text>`;
+};
+V.f18celular = (t, o) => { const acc = ACC(); return F18FONE(acc, clamp(t / 1.2), 0) + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="#9c958e" opacity="${ap(t, 1.2, .4)}">BATERIA CHEIA</text>`; };
+V.f18celular2 = (t, o) => {
+  const acc = ACC(); let s = F18FONE(acc, 1, .5 + .5 * Math.sin(t * 3));
+  for (let i = 0; i < 9; i++) { const x = 430 + (i * 71) % 220, y = 800 + 100 * Math.abs(Math.sin(t * 1.5 + i)) + (i * 53) % 280; s += `<circle cx="${x}" cy="${y}" r="5" fill="${acc}" opacity=".6"/>`; }
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="#9c958e">TELA APAGADA</text>`;
+};
+V.f18silencio = (t, o) => {
+  const acc = ACC(), k = 1 - easeInOut(clamp((t - .3) / 1.8)); let s = "";
+  for (let i = 0; i < 21; i++) { const h = (30 + 130 * Math.abs(Math.sin(i * 1.7 + t * 5))) * k + 3; s += `<rect x="${110 + i * 42}" y="${1000 - h / 2}" width="16" height="${h}" rx="8" fill="${acc}" opacity="${.35 + .5 * k}"/>`; }
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="28" letter-spacing="14" fill="#cfc6bb" opacity="${ap(t, 1.2, .5)}">SILÊNCIO</text>`;
+};
+V.f18maopeito = (t, o) => {
+  const acc = ACC(), br = Math.sin(t * 2.2); let s = PS(540, 1270, 3.2, "#cfc6bb", 1);
+  s += `<circle cx="540" cy="1030" r="${110 + 40 * br}" fill="${acc}" opacity="${.2 + .08 * br}" filter="url(#blurG)"/><circle cx="540" cy="1030" r="${60 + 26 * br}" fill="none" stroke="${acc}" stroke-width="4" opacity=".7"/>`;
+  s += `<rect x="500" y="1005" width="86" height="40" rx="20" fill="#f3ede6" transform="rotate(-12 540 1030)"/>` + ESTRELA(540, 1030, 12, acc, .9);
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="${acc}">${br > 0 ? "INSPIRE" : "EXPIRE"}</text>`;
+};
+
 /* ---------------- TEXTOS ---------------- */
 function legenda(cena, t) {
   const txt = cena.legenda || "", el = $("legenda");
