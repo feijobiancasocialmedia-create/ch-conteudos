@@ -2106,6 +2106,81 @@ V.f18maopeito = (t, o) => {
   return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="${acc}">${br > 0 ? "INSPIRE" : "EXPIRE"}</text>`;
 };
 
+/* ---- Dia 19: A medida (vinho, Efésios, Ritmo) ---- */
+const F19MIX = (a, b, p) => { const h = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16)); const A = h(a), B = h(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * p)).join(",")})`; };
+const F19JARRO = (x, y, k, liq, op) => `<g transform="translate(${x},${y}) scale(${k})" opacity="${op}"><path d="M-42 -180 h84 v34 q70 40 70 116 q0 30 -32 30 h-160 q-32 0 -32 -30 q0 -76 70 -116z" fill="${liq}" fill-opacity=".6" stroke="#cfc6bb" stroke-width="6" stroke-linejoin="round"/><ellipse cx="0" cy="-180" rx="42" ry="9" fill="none" stroke="#cfc6bb" stroke-width="5"/></g>`;
+const F19TACA = (x, y, k, liq, lvl, acc) => `<g transform="translate(${x},${y}) scale(${k})"><path d="M-48 -120 h96 q0 78 -48 88 q-48 -10 -48 -88z" fill="none" stroke="#f3ede6" stroke-width="6" stroke-linejoin="round"/><path d="M-${44 * lvl + 4} ${-120 + 78 * (1 - lvl)} h${88 * lvl + 8} q0 ${60 * lvl} -${44 * lvl + 4} ${68 * lvl}q-${44 * lvl + 4} -${8 * lvl} -${44 * lvl + 4} -${68 * lvl}z" fill="${liq}" opacity="${lvl > 0 ? .85 : 0}"/><line x1="0" y1="-32" x2="0" y2="0" stroke="#f3ede6" stroke-width="6"/><line x1="-34" y1="0" x2="34" y2="0" stroke="#f3ede6" stroke-width="6" stroke-linecap="round"/></g>`;
+V.f19jarros = (t, o) => {
+  const acc = ACC(), p = easeInOut(clamp((t - 1) / 1.8)), liq = F19MIX("#7fa6b8", "#8a2f3d", p); let s = `<circle cx="540" cy="980" r="260" fill="${acc}" opacity="${.1 * p}" filter="url(#blurG)"/>`;
+  [[250, 1210, .9], [540, 1230, 1.1], [830, 1210, .9]].forEach(([x, y, k], i) => { s += F19JARRO(x, y, k, liq, ap(t, i * .15, .35)); });
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="${p > .5 ? acc : "#9c958e"}">${p > .5 ? "VINHO" : "ÁGUA"}</text>`;
+};
+V.f19festa = (t, o) => {
+  const acc = ACC(); let s = `<path d="M110 760 Q540 860 970 760" fill="none" stroke="#6d6762" stroke-width="3"/>`;
+  for (let i = 0; i < 9; i++) { const x = 110 + i * 107.5, y = 760 + 100 * Math.sin(3.14 * i / 8) * .96; s += `<circle cx="${x}" cy="${y + 12}" r="9" fill="${acc}" opacity="${.35 + .4 * Math.abs(Math.sin(t * 2 + i))}"/>`; }
+  s += `<rect x="120" y="1200" width="840" height="14" rx="7" fill="#6d6762"/>`;
+  for (let i = 0; i < 5; i++) s += `<g opacity="${ap(t, .2 + i * .2, .3)}">` + F19TACA(210 + i * 165, 1200, 1.2, "#8a2f3d", 0, acc) + `</g>`;
+  const a = ap(t, 1.2, .4); return s + `<g opacity="${a}" transform="translate(540,1010) rotate(${-3 + 3 * Math.sin(t * 3)})"><rect x="-190" y="-44" width="380" height="88" rx="10" fill="#14110f" stroke="${acc}" stroke-width="6"/><text y="14" text-anchor="middle" ${MONO} font-size="40" letter-spacing="8" fill="${acc}">SEM VINHO</text></g>`;
+};
+V.f19taca = (t, o) => {
+  const acc = ACC(), l = easeInOut(clamp(t / 1.6)); let s = `<circle cx="540" cy="1000" r="${150 + 90 * l}" fill="${acc}" opacity="${.08 + .12 * l}" filter="url(#blurG)"/>` + F19TACA(540, 1190, 3.2, "#8a2f3d", l, acc);
+  for (let i = 0; i < 8; i++) { const p = ((t * .5 + i / 8) % 1); s += `<circle cx="${540 + (i - 3.5) * 50}" cy="${760 - p * 80}" r="${5 - 3 * p}" fill="${acc}" opacity="${(1 - p) * l}"/>`; }
+  return s;
+};
+V.f19carta = (t, o) => {
+  const acc = ACC(); let s = `<circle cx="540" cy="900" r="${130 + 10 * Math.sin(t * 2)}" fill="${acc}" opacity=".16" filter="url(#blurG)"/>` + ESTRELA(540, 800, 40, acc, ap(t, 1.8, .5));
+  s += `<rect x="250" y="880" width="580" height="380" rx="14" fill="#14110f" stroke="#cfc6bb" stroke-width="6"/><rect x="230" y="866" width="620" height="28" rx="14" fill="#2a2623" stroke="#cfc6bb" stroke-width="4"/><rect x="230" y="1248" width="620" height="28" rx="14" fill="#2a2623" stroke="#cfc6bb" stroke-width="4"/>`;
+  for (let i = 0; i < 6; i++) { const a = ap(t, .1 + i * .3, .3); s += `<path d="M300 ${950 + i * 52} h${i === 5 ? 260 : 480}" stroke="${i > 3 ? acc : "#6d6762"}" stroke-width="8" stroke-linecap="round" opacity="${a}"/>`; }
+  return s;
+};
+V.f19leme = (t, o) => {
+  const acc = ACC(), amp = 4 + 40 * clamp((t - 1) / 2.5), ang = amp * Math.sin(t * (2 + 3 * clamp((t - 1) / 2.5))); let s = `<g transform="translate(540,1000) rotate(${ang})"><circle r="200" fill="none" stroke="#cfc6bb" stroke-width="12"/><circle r="140" fill="none" stroke="#6d6762" stroke-width="5"/><circle r="36" fill="#14110f" stroke="${acc}" stroke-width="7"/>`;
+  for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283; s += `<line x1="${Math.cos(a) * 36}" y1="${Math.sin(a) * 36}" x2="${Math.cos(a) * 250}" y2="${Math.sin(a) * 250}" stroke="${acc}" stroke-width="9" stroke-linecap="round"/><circle cx="${Math.cos(a) * 250}" cy="${Math.sin(a) * 250}" r="14" fill="#cfc6bb"/>`; }
+  return s + `</g><text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="${acc}">COMANDO DE SI</text>`;
+};
+V.f19pendulo = (t, o) => {
+  const acc = ACC(), a = .5 * Math.sin(t * 2.2), x = 540 + 420 * Math.sin(a), y = 760 + 420 * Math.cos(a); let s = `<line x1="300" y1="760" x2="780" y2="760" stroke="#6d6762" stroke-width="8" stroke-linecap="round"/><path d="M${540 + 420 * Math.sin(-.5)} ${760 + 420 * Math.cos(-.5)} A420 420 0 0 0 ${540 + 420 * Math.sin(.5)} ${760 + 420 * Math.cos(.5)}" fill="none" stroke="${acc}" stroke-width="3" stroke-dasharray="10 12" opacity=".45"/>`;
+  s += `<line x1="540" y1="760" x2="${x}" y2="${y}" stroke="#cfc6bb" stroke-width="6"/><circle cx="${x}" cy="${y}" r="54" fill="#14110f" stroke="${acc}" stroke-width="8"/><circle cx="${x}" cy="${y}" r="90" fill="${acc}" opacity=".15" filter="url(#blurG)"/><circle cx="540" cy="760" r="14" fill="${acc}"/>`;
+  return s + `<text x="190" y="1300" text-anchor="middle" ${MONO} font-size="26" letter-spacing="8" fill="${a < 0 ? acc : "#6d6762"}">FLUXO</text><text x="890" y="1300" text-anchor="middle" ${MONO} font-size="26" letter-spacing="8" fill="${a > 0 ? acc : "#6d6762"}">REFLUXO</text>`;
+};
+V.f19vaivem = (t, o) => {
+  const acc = ACC(), amp = Math.min(1.15, .3 + .22 * t), a = amp * Math.sin(t * 2.2), x = 540 + 420 * Math.sin(a), y = 760 + 420 * Math.cos(a); let s = `<line x1="300" y1="760" x2="780" y2="760" stroke="#6d6762" stroke-width="8" stroke-linecap="round"/>`;
+  for (let i = 1; i < 7; i++) { const b = amp * Math.sin((t - i * .05) * 2.2); s += `<circle cx="${540 + 420 * Math.sin(b)}" cy="${760 + 420 * Math.cos(b)}" r="${50 - i * 5}" fill="${acc}" opacity="${.3 - i * .04}"/>`; }
+  s += `<line x1="540" y1="760" x2="${x}" y2="${y}" stroke="#cfc6bb" stroke-width="6"/><circle cx="${x}" cy="${y}" r="54" fill="#14110f" stroke="${acc}" stroke-width="8"/><circle cx="540" cy="760" r="14" fill="${acc}"/>`;
+  return s + `<text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="9" fill="${acc}" opacity="${ap(t, 1.5, .5)}">EXTREMO, VOLTA MAIS FORTE</text>`.replace("EXTREMO, VOLTA MAIS FORTE", "VOLTA MAIS FORTE");
+};
+V.f19escapes = (t, o) => {
+  const acc = ACC(); let s = "";
+  [["BEBER", .1], ["COMPRAR", 1.2], ["COMER", 2.4], ["TRABALHAR", 3.5], ["ROLAR A TELA", 4.7]].forEach(([w, ts], i) => { const a = ap(t, ts, .3), y = 700 + i * 112;
+    s += `<g opacity="${a}" transform="translate(${(1 - a) * -40},0)"><rect x="140" y="${y}" width="800" height="92" rx="14" fill="#14110f" stroke="${acc}" stroke-width="4"/><circle cx="200" cy="${y + 46}" r="12" fill="${acc}"/><text x="240" y="${y + 60}" ${MONO} font-size="38" letter-spacing="6" fill="#f3ede6">${w}</text><text x="900" y="${y + 58}" text-anchor="end" ${MONO} font-size="26" letter-spacing="5" fill="${acc}">DEMAIS</text></g>`; });
+  return s;
+};
+V.f19saidas = (t, o) => {
+  const acc = ACC(), d = easeInOut(clamp((t - .2) / 1.2)); let s = `<rect x="360" y="720" width="360" height="520" fill="${acc}" opacity="${.15 + .45 * d}"/><rect x="360" y="720" width="360" height="520" fill="none" stroke="#cfc6bb" stroke-width="8"/>`;
+  s += `<path d="M360 720 L${360 + 120 * (1 - d) + 20} ${740 + 20 * d} L${360 + 120 * (1 - d) + 20} ${1220 - 20 * d} L360 1240Z" fill="#2a2623" stroke="#cfc6bb" stroke-width="5"/>`;
+  s += `<rect x="440" y="650" width="200" height="50" rx="8" fill="#14110f" stroke="${acc}" stroke-width="4"/><text x="540" y="686" text-anchor="middle" ${MONO} font-size="28" letter-spacing="8" fill="${acc}">ESCAPE</text>`;
+  return s + PS(180, 1240, 1.9, "#f3ede6", 1) + PS(900, 1240, 1.9, "#cfc6bb", ap(t, .6, .3)) + `<circle cx="540" cy="980" r="${160 * d}" fill="${acc}" opacity=".2" filter="url(#blurG)"/>`;
+};
+V.f19respiro = (t, o) => {
+  const acc = ACC(), br = Math.sin(t * 1.8); let s = "";
+  for (let i = 0; i < 4; i++) s += `<circle cx="540" cy="1000" r="${100 + i * 50 + 40 * br}" fill="none" stroke="${acc}" stroke-width="4" opacity="${.7 - i * .15}"/>`;
+  return s + `<circle cx="540" cy="1000" r="${70 + 26 * br}" fill="${acc}" opacity=".85"/><text x="540" y="1320" text-anchor="middle" ${MONO} font-size="28" letter-spacing="14" fill="${acc}">RESPIRO</text>`;
+};
+V.f19manda = (t, o) => {
+  const acc = ACC(), j = 6 * Math.sin(t * 5); let s = `<rect x="360" y="700" width="360" height="110" rx="14" fill="#14110f" stroke="${acc}" stroke-width="7"/><text x="540" y="772" text-anchor="middle" ${MONO} font-size="42" letter-spacing="10" fill="${acc}">ESCAPE</text>`;
+  [[430, 480, 1], [540, 540, 1.2], [650, 600, 1]].forEach(([x1, x2], i) => { s += `<path d="M${x1} 810 Q${x1 + j * (i - 1)} 930 ${x2 + (i - 1) * 40 + 0} ${1030 + i % 2 * 12}" fill="none" stroke="${acc}" stroke-width="3.5" opacity=".8"/>`; });
+  return s + PS(540 + j * .6, 1290, 1.95, "#cfc6bb", 1);
+};
+V.f19fugir = (t, o) => {
+  const acc = ACC(), p = easeInOut(clamp(t / 3)), x = 780 - 420 * p; let s = `<rect x="130" y="880" width="170" height="360" rx="8" fill="${acc}" opacity=".2" stroke="${acc}" stroke-width="6"/><text x="215" y="860" text-anchor="middle" ${MONO} font-size="26" letter-spacing="8" fill="${acc}">SAÍDA</text>`;
+  for (let i = 0; i < 6; i++) s += `<line x1="${x + 90 + i * 30}" y1="${1060 + (i % 3) * 50}" x2="${x + 150 + i * 30}" y2="${1060 + (i % 3) * 50}" stroke="#6d6762" stroke-width="5" stroke-linecap="round" opacity="${1 - p}"/>`;
+  return s + PS(x, 1240, 2.1, "#f3ede6", 1);
+};
+V.f19relogio = (t, o) => {
+  const acc = ACC(), p = clamp(t / 3.2), n = Math.max(0, 10 - Math.floor(p * 10.5)), C = 2 * 3.1416 * 210; let s = `<circle cx="540" cy="1000" r="210" fill="none" stroke="#2a2623" stroke-width="16"/><circle cx="540" cy="1000" r="210" fill="none" stroke="${acc}" stroke-width="16" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * p}" transform="rotate(-90 540 1000)"/>`;
+  return s + `<text x="540" y="1060" text-anchor="middle" ${SERIF} font-size="170" fill="#f3ede6">${n}</text><text x="540" y="1320" text-anchor="middle" ${MONO} font-size="26" letter-spacing="10" fill="${acc}">SEGUNDOS</text>`;
+};
+
 /* ---------------- TEXTOS ---------------- */
 function legenda(cena, t) {
   const txt = cena.legenda || "", el = $("legenda");

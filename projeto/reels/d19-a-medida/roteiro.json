@@ -1,0 +1,139 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-medida.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.9,
+   "secao": "medida",
+   "visual": "f19jarros",
+   "legenda": "O primeiro milagre de Jesus foi transformando *água em vinho.*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 5.0,
+   "secao": "medida",
+   "visual": "f19festa",
+   "legenda": "Segundo *João 2,* a festa de casamento a que ele foi convidado ficou *sem vinho,*"
+  },
+  {
+   "duracao": 2.3,
+   "secao": "medida",
+   "visual": "f19taca",
+   "legenda": "e Jesus transformou *água em vinho.*"
+  },
+  {
+   "duracao": 2.4,
+   "secao": "medida",
+   "visual": "titulo",
+   "legenda": "Já em *Efésios 5,* Paulo escreve,",
+   "titulo": "Efésios *5*",
+   "rotulo": "",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 3.6,
+   "secao": "medida",
+   "visual": "f19carta",
+   "legenda": "*Não se embriaguem* com vinho, mas sejam *cheios do Espírito.*"
+  },
+  {
+   "duracao": 4.4,
+   "secao": "medida",
+   "visual": "f19leme",
+   "legenda": "O alerta é sobre perder o *comando de si mesmo,* e não sobre o prazer."
+  },
+  {
+   "duracao": 2.0,
+   "secao": "medida",
+   "visual": "titulo",
+   "legenda": "Entre as *12 leis universais,*",
+   "titulo": "As *12 leis* universais",
+   "rotulo": "",
+   "tamanho_titulo": 96
+  },
+  {
+   "duracao": 4.2,
+   "secao": "medida",
+   "visual": "f19pendulo",
+   "legenda": "a lei do *ritmo* ensina que tudo tem *fluxo* e *refluxo,* como um pêndulo.",
+   "titulo": "Lei do *Ritmo*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 4.4,
+   "secao": "medida",
+   "visual": "f19vaivem",
+   "legenda": "Quanto mais longe ele vai para um lado, mais *forte* tende a voltar para o *outro.*"
+  },
+  {
+   "duracao": 1.7,
+   "secao": "medida",
+   "visual": "titulo",
+   "legenda": "Isso vale para você *hoje.*",
+   "titulo": "Vale para você *hoje*",
+   "rotulo": "",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 6.4,
+   "secao": "medida",
+   "visual": "f19escapes",
+   "legenda": "*Beber* demais, *comprar* demais, *comer* demais, *trabalhar* demais, *rolar a tela* demais."
+  },
+  {
+   "duracao": 1.6,
+   "secao": "medida",
+   "visual": "f19saidas",
+   "legenda": "Todos são *escapes.*"
+  },
+  {
+   "duracao": 2.5,
+   "secao": "medida",
+   "visual": "f19respiro",
+   "legenda": "Um escape, em medida, pode ser um *respiro.*"
+  },
+  {
+   "duracao": 3.0,
+   "secao": "medida",
+   "visual": "f19manda",
+   "legenda": "O *excesso* começa quando ele passa a *mandar em você.*"
+  },
+  {
+   "duracao": 3.8,
+   "secao": "medida",
+   "visual": "f19fugir",
+   "legenda": "*Faça isto.* Da próxima vez que sentir vontade de *fugir* de algo,"
+  },
+  {
+   "duracao": 3.7,
+   "secao": "medida",
+   "visual": "f19relogio",
+   "legenda": "pare *10 segundos* e pergunte do que você está tentando *escapar.*"
+  },
+  {
+   "duracao": 2.2,
+   "secao": "medida",
+   "visual": "engaja",
+   "legenda": "*Salve* este vídeo para lembrar dessa pergunta.",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 2.44,
+   "secao": "medida",
+   "visual": "engaja",
+   "legenda": "E *envie* para alguém que anda no *limite.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}
