@@ -1,0 +1,116 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-pharmakon.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 3.9,
+   "secao": "pharmakon",
+   "visual": "f20broto",
+   "legenda": "Antes de ser *proibida,* a cannabis foi considerada uma *planta sagrada.*",
+   "soco": 0.05
+  },
+  {
+   "duracao": 3.9,
+   "secao": "pharmakon",
+   "visual": "f20india",
+   "legenda": "Na *Índia,* textos védicos a citam entre as *plantas sagradas.*"
+  },
+  {
+   "duracao": 4.4,
+   "secao": "pharmakon",
+   "visual": "f20china",
+   "legenda": "Na *China,* ela consta em um dos *tratados de ervas* mais antigos que se conhece."
+  },
+  {
+   "duracao": 5.6,
+   "secao": "pharmakon",
+   "visual": "f20caminho",
+   "legenda": "Para essas tradições, curar o *corpo* e cuidar do *espírito* faziam parte do *mesmo caminho.*"
+  },
+  {
+   "duracao": 3.5,
+   "secao": "pharmakon",
+   "visual": "f20seculo",
+   "legenda": "A proibição em escala mundial só veio no *século XX.*"
+  },
+  {
+   "duracao": 4.2,
+   "secao": "pharmakon",
+   "visual": "f20tres",
+   "legenda": "*Medicina, política* e *preconceito* apareceram juntos nessa decisão."
+  },
+  {
+   "duracao": 2.2,
+   "secao": "pharmakon",
+   "visual": "titulo",
+   "legenda": "Entre as *12 leis universais,*",
+   "titulo": "As *12 leis* universais",
+   "tamanho_titulo": 96
+  },
+  {
+   "duracao": 3.6,
+   "secao": "pharmakon",
+   "visual": "f20polos",
+   "legenda": "a lei da *polaridade* ensina que tudo tem *dois polos.*",
+   "titulo": "Lei da *Polaridade*",
+   "tamanho_titulo": 84
+  },
+  {
+   "duracao": 2.2,
+   "secao": "pharmakon",
+   "visual": "f20gregos",
+   "legenda": "Os *gregos* tinham uma palavra para isso,"
+  },
+  {
+   "duracao": 3.9,
+   "secao": "pharmakon",
+   "visual": "f20pharmakon",
+   "legenda": "*pharmakon,* que significa *remédio* e *veneno* ao mesmo tempo."
+  },
+  {
+   "duracao": 5.1,
+   "secao": "pharmakon",
+   "visual": "f20dose",
+   "legenda": "O que separa um do outro é a *dose,* a *indicação* e a *consciência* de quem usa."
+  },
+  {
+   "duracao": 1.6,
+   "secao": "pharmakon",
+   "visual": "titulo",
+   "legenda": "Isso vale para você *hoje.*",
+   "titulo": "Vale para você *hoje*",
+   "tamanho_titulo": 104
+  },
+  {
+   "duracao": 5.7,
+   "secao": "pharmakon",
+   "visual": "f20maos",
+   "legenda": "Quase tudo que chega às suas mãos tem *dois polos:* o *alimento,* a *tela,* a *palavra.*"
+  },
+  {
+   "duracao": 2.7,
+   "secao": "pharmakon",
+   "visual": "f20rotina",
+   "legenda": "*Faça isto.* Escolha uma coisa da sua *rotina*"
+  },
+  {
+   "duracao": 4.2,
+   "secao": "pharmakon",
+   "visual": "f20escala",
+   "legenda": "e descubra onde está a *dose* em que ela *ajuda* e onde passa a *ferir.*"
+  },
+  {
+   "duracao": 2.62,
+   "secao": "pharmakon",
+   "visual": "siga",
+   "legenda": "*Siga* esse perfil para mais *autoconhecimento.*"
+  }
+ ]
+}
