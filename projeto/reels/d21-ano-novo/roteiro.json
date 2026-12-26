@@ -1,0 +1,131 @@
+{
+ "config": {
+  "handle": "@codigo.hermetico.777",
+  "cor_destaque": "#D9B26A",
+  "fps": 30,
+  "narracao": "audio/voz-dinamica.wav",
+  "musica": "../../musica/trilha-anonovo.wav",
+  "volume_musica": 1.6,
+  "duck_ratio": 3
+ },
+ "cenas": [
+  {
+   "duracao": 2.7,
+   "secao": "ano novo",
+   "visual": "f21trono",
+   "legenda": "Em *Apocalipse,* quem está no trono diz,",
+   "soco": 0.05
+  },
+  {
+   "duracao": 2.6,
+   "secao": "ano novo",
+   "visual": "f21novas",
+   "legenda": "*Eis que faço novas* todas as coisas."
+  },
+  {
+   "duracao": 1.9,
+   "secao": "ano novo",
+   "visual": "titulo",
+   "legenda": "Mas repare o que diz o *verso anterior.*",
+   "titulo": "Verso *anterior*",
+   "rotulo": "Apocalipse 21:4",
+   "tamanho_titulo": 100
+  },
+  {
+   "duracao": 3.8,
+   "secao": "ano novo",
+   "visual": "f21lagrimas",
+   "legenda": "As *lágrimas* são enxugadas e as *coisas antigas* passaram."
+  },
+  {
+   "duracao": 3.3,
+   "secao": "ano novo",
+   "visual": "f21ordem",
+   "legenda": "Primeiro vem o *fim* do que pesava e depois o *novo.*"
+  },
+  {
+   "duracao": 2.0,
+   "secao": "ano novo",
+   "visual": "f21virada",
+   "legenda": "A virada do ano não *muda ninguém.*"
+  },
+  {
+   "duracao": 5.0,
+   "secao": "ano novo",
+   "visual": "f21mesma",
+   "legenda": "Quem chega ao dia primeiro com a *mesma cabeça* do dia 31 só trocou a *data* no calendário."
+  },
+  {
+   "duracao": 2.2,
+   "secao": "ano novo",
+   "visual": "titulo",
+   "legenda": "Entre as *12 leis universais,*",
+   "titulo": "As *12 leis* universais",
+   "rotulo": "",
+   "tamanho_titulo": 96
+  },
+  {
+   "duracao": 2.4,
+   "secao": "ano novo",
+   "visual": "titulo",
+   "legenda": "a lei da *transmutação perpétua* da energia",
+   "titulo": "Transmutação *Perpétua*",
+   "rotulo": "da energia",
+   "tamanho_titulo": 88
+  },
+  {
+   "duracao": 2.9,
+   "secao": "ano novo",
+   "visual": "f21transforma",
+   "legenda": "ensina que tudo está em constante *transformação*"
+  },
+  {
+   "duracao": 4.8,
+   "secao": "ano novo",
+   "visual": "f21padroes",
+   "legenda": "e que novas atitudes podem transformar *experiências, emoções* e *padrões.*"
+  },
+  {
+   "duracao": 4.0,
+   "secao": "ano novo",
+   "visual": "f21repete",
+   "legenda": "A *atitude velha* repetida só entrega o *ano velho* com data nova."
+  },
+  {
+   "duracao": 5.6,
+   "secao": "ano novo",
+   "visual": "f21tres",
+   "legenda": "*Faça isto agora.* Escreva *três coisas* nos comentários que você quer deixar em 2026."
+  },
+  {
+   "duracao": 3.4,
+   "secao": "ano novo",
+   "visual": "f21tipos",
+   "legenda": "Pode ser um *hábito,* um *peso* ou até mesmo uma *mágoa.*"
+  },
+  {
+   "duracao": 6.2,
+   "secao": "ano novo",
+   "visual": "f21atitude",
+   "legenda": "Depois, fale mentalmente uma *única atitude nova* para ser seu novo *hábito fixo* em 2027."
+  },
+  {
+   "duracao": 4.2,
+   "secao": "ano novo",
+   "visual": "engaja",
+   "legenda": "*Salve* este vídeo para refazer este exercício em uma folha de papel no dia 31",
+   "opcoes": {
+    "modo": "salve"
+   }
+  },
+  {
+   "duracao": 3.81,
+   "secao": "ano novo",
+   "visual": "engaja",
+   "legenda": "e *envie* para alguém que quer um *2027 diferente.*",
+   "opcoes": {
+    "modo": "envie"
+   }
+  }
+ ]
+}
